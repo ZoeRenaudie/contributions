@@ -23,6 +23,7 @@
   margin-top: 1em;  
   }
 
+
 .reveal .logos {
   margin-top: 2em;
 }
@@ -32,18 +33,18 @@
 # Humanités numériques et patrimoine culturel : enjeux et perspectives
 
 Zoë Renaudie  
-Université de Montréal   
-11 novembre 2026  
+Université d'Ottawa  
+16 octobre 2026  
 
 /** Notes **/
 
-Présentation
+Introduction
 
-Je suis Zoë Renaudie, conservatrice-restauratrice d'art contemporain, spécialisée dans la documentation des expositions et la conservation d'œuvres complexes. J'ai plus d'une décennie d'expérience dans des institutions culturelles : j'ai été responsable de la conservation à la Collection Lambert, à Avignon, puis chargée des œuvres complexes au département de production d'expositions de Luma Arles. J'interroge les logiques d'accumulation et de préservation de la conservation occidentale, pour penser des pratiques attentives au changement, à la disparition et aux temporalités non linéaires. Chercheuse queer, je m'intéresse aux intersections entre conservation, documentation et technologies numériques, dans une perspective ouverte aux pratiques open GLAM+ et attentive aux communautés marginalisées. Je suis doctorante en histoire de l'art, option muséologie, à l'Université de Montréal, sous la direction d'Emmanuel Château-Dutier. Ma thèse, « Conserver l'éphémère : pour la documentation de l'exposition », s'inscrit dans le partenariat Nouveaux usages des collections dans les musées d'art (CIÉCO).
+I am Zoë Renaudie, a contemporary art conservator-restorer specializing in exhibition documentation and the conservation of complex works. I have more than a decade of experience in cultural institutions: I was head of conservation at the Collection Lambert in Avignon, then in charge of complex works in the exhibition production department at Luma Arles. I question the logics of accumulation and preservation in Western conservation, in order to think through practices attentive to change, disappearance and non-linear temporalities. As a queer researcher, I am interested in the intersections of conservation, documentation and digital technologies, from a perspective open to open GLAM+ practices and attentive to marginalized communities. I am a doctoral candidate in art history, museology option, at the Université de Montréal, under the supervision of Emmanuel Château-Dutier. My thesis, « Conserver l'éphémère : pour la documentation de l'exposition », is part of the partnership Nouveaux usages des collections dans les musées d'art (CIÉCO).
 
-Je vous propose une introduction aux enjeux et aux perspectives des humanités numériques en patrimoine. Mon approche est surtout muséale, mais bien des points valent pour les autres types de patrimoines, et j'ai intégré des exemples de plusieurs domaines des GLAM+. Je ne présenterai pas toutes les applications d'humanités numériques du domaine : je vous introduirai quelques notions et quelques projets auxquels je suis attachée.
+I would like to offer you an introduction to the issues and perspectives of the digital humanities in heritage. My approach is mainly museological, but many points hold for other types of heritage, and I have included examples from several GLAM+ domains. I will not present every digital humanities application in the field: I will introduce a few notions and a few projects I am attached to.
 
-plan
+Outline
 
 ===vvvvvv===
 
@@ -55,9 +56,9 @@ plan
 
 /** Notes **/
 
-Les humanités numériques se situent à la croisée des sciences humaines et de l'informatique. On y emploie des méthodes et outils numériques pour étudier nos corpus, mais on interroge aussi ces technologies elle-mêmes.
+The digital humanities sit at the crossroads of the humanities and computer science. They use digital methods and tools to study our corpora, but they also question these technologies themselves.
 
-Cette seconde dimension est essentielle. Il ne s'agit pas seulement de s'équiper en logiciels sinon aujourd'hui cela inlcuerait tout le monde car je connais peut de gens qui ne font aucun usage du numérique dans leur travail de recherche. Les humanités numériques est un champ qui porte un regard critique sur ses propres instruments. Si vous intégrez ces réflexions à votre travail, vous vous rattachez, de fait, à ce champ. Les humanités numériques c'est une communauté de pratique plutôt qu'une spécialité. Dans cette communauté on travaille aux côtés d'historiens, littéraires, anthropologues mais aussi des informaticiens et ingénieurs. Il ne faut pas specifiquement savoir coder mais au moins comprendre et apprendre comment les technologies qu'on utilise fonctionnent. 
+This second dimension is essential. It is not only a matter of equipping ourselves with software, otherwise today it would include everyone, since I know few people who make no use of digital tools in their research. The digital humanities are a field that takes a critical look at its own instruments. If you integrate these reflections into your work, you are, in effect, part of this field. The digital humanities are a community of practice rather than a specialty. In this community, we work alongside historians, literary scholars and anthropologists, but also computer scientists and engineers. You do not specifically need to know how to code, but you should at least understand and learn how the technologies you use work.
 
 ===vvvvvv===
 
@@ -69,11 +70,11 @@ Cette seconde dimension est essentielle. Il ne s'agit pas seulement de s'équipe
 
 /** Notes **/
 
-Ces textes fondateurs sont des manifestes qui orientent nos pratiques. Trois principes en ressortent :
+These founding texts are manifestos that orient our practices. Three principles emerge from them:
 
-- l'ouverture, c'est-à-dire l'accès libre aux données et aux outils;
-- l'interdisciplinarité;
-- l'usage des technologies pour enrichir à la fois la recherche et la médiation.
+- openness, that is, free access to data and tools;
+- interdisciplinarity;
+- the use of technologies to enrich both research and mediation.
 
 ===vvvvvv===
 
@@ -85,7 +86,7 @@ Ces textes fondateurs sont des manifestes qui orientent nos pratiques. Trois pri
 
 /** Notes **/
 
-Concernant la généalogie de l'informatique et du patrimoine, l'informatique au musée ne date pas d'hier. Dès la fin des années 1960, à peine quinze ans après l'apparition de l'ordinateur commercial, des professionnels des musées se réunissent au Met pour réfléchir aux « applications potentielles » de ces machines : catalogage, inventaire, recherche documentaire et publient ces actes. 
+Regarding the genealogy of computing and heritage, computers in museums are nothing new. As early as the late 1960s, barely fifteen years after the appearance of the commercial computer, museum professionals gathered at the Met to reflect on the "potential applications" of these machines: cataloguing, inventory, documentary research, and they published the proceedings.
 
 ===vvvvvv===
 
@@ -107,12 +108,13 @@ Concernant la généalogie de l'informatique et du patrimoine, l'informatique au
 
 
 
+
 /** Notes **/
 
-Second exemple, en histoire de l'art cette fois. Le Census of Antique Works of Art and Architecture Known to the Renaissance est lancé en 1946 par des historiens de l'art qui souhaitaient recenser les œuvres antiques connues des artistes de la Renaissance. Au début des années 1980, avec la Bibliotheca Hertziana, le Warburg Institute et le soutien de l'Art History Information Program du Getty, le projet passe des fiches cartonnées à une base de données informatisée. Ils ont fait un site web pour les 75 ans du projet (https://www.census.de/it/exhibition/)
-Édité par Laura Corti, ce volume de travail documente précisément l'état de l'art, les modèles de données et la méthodologie technique employés pour numériser ces milliers d'œuvres et de connexions iconographiques.
+A second example, this time in art history. The Census of Antique Works of Art and Architecture Known to the Renaissance was launched in 1946 by art historians who wanted to record the antique works known to Renaissance artists. In the early 1980s, with the Bibliotheca Hertziana, the Warburg Institute and the support of the Getty's Art History Information Program, the project moved from index cards to a computerized database. They built a website for the project's 75th anniversary (https://www.census.de/it/exhibition/).
+Edited by Laura Corti, this working volume precisely documents the state of the art, the data models and the technical methodology used to digitize these thousands of works and iconographic connections.
 
-À droite, Jacques Thuillier (1928-2011), historien de l'art français, plaide dès les années 1970 pour la constitution de banques de données en histoire de l'art. Sa revue H.A.M.I. (1983-1996) sert de réseau d'échange aux chercheurs francophones. Dans cet éditorial de 1989, il analyse les possibilités de partage des savoirs, mais aussi les résistances institutionnelles : crainte de perdre le contrôle des données, hiérarchies académiques, coûts. [Les mêmes questions reviennent aujourd'hui pour l'IA]
+On the right, Jacques Thuillier (1928-2011), a French art historian, advocated from the 1970s for the creation of data banks in art history. His journal H.A.M.I. (1983-1996) served as an exchange network for French-speaking researchers. In this 1989 editorial, he analyzes the possibilities of knowledge sharing, but also institutional resistances: fear of losing control over data, academic hierarchies, costs. [The same questions come back today with AI.]
 
 ===vvvvvv===
 
@@ -122,7 +124,7 @@ AHWA-AWHA (1997-2003) https://unites.uqam.ca/AHWA
 
 /** Notes **/
 
-Troisième jalon, plus proche de nous : AHWA, l'Art History Webmasters Association (1997-2003), l'un des premiers réseaux de recherche en histoire de l'art assistée par ordinateur. Son ancrage est québécois, puisque la revue était hébergée à l'UQAM. 
+A third milestone, closer to us: AHWA, the Art History Webmasters Association (1997-2003), one of the first research networks in computer-assisted art history. It is anchored in Quebec, since the journal was hosted at UQAM.
 
 ===vvvvvv===
 
@@ -137,39 +139,39 @@ Troisième jalon, plus proche de nous : AHWA, l'Art History Webmasters Associati
 
 /** Notes **/
 
-Cette frise résume les grandes tendances des dernières décennies de l'informatique muséal pour vous donner une idée. 
+This timeline summarizes the major trends of the last decades of museum computing, to give you an idea.
 
-- **1970, premiers développements.** Les musées doivent démontrer leur responsabilité envers leurs collections (*accountability*) : on voit apparaître des services d'audit et les premiers systèmes informatiques dans les universités et les collectivités. Au Royaume-Uni, la Museum Documentation Association (MDA, 1977) produit des standards, des manuels, des systèmes de catalogage sur fiches. La priorité va à l'inventaire, au contrôle et à la responsabilité, et les premiers spécialistes de l'information arrivent dans les musées.
-- **1980, micro-informatique.** L'informatique se généralise, souvent par des systèmes conçus en interne, et les rôles se spécialisent. La première conférence sur la gestion des collections dans les musées a lieu en 1987.
-- **1990, société de l'information et standardisation.** travaux sur la terminologie et les normes, création du consortium Consortium for Computer Interchange of Museum Information (CIMI), une initiative pour les IT de musées, initiatives européennes (EMII), convergence entre musées, bibliothèques et archives (GLAM). Les plus grands musées se dotent de départements de documentation, et SPECTRUM est très largement adopté au Royaume-Uni.
-- **2000, numérisation de masse et diffusion web.** Les politiques gouvernementales visent l'accès et les attentes du public augmentent. On passe d'une logique d'inventaire à une logique d'information, avec des systèmes actifs tournés vers l'accès et des collaborations avec le monde académique.
-- **2010, ouverture et participation.** Les musées adoptent des politiques d'Open Access et d'Open Data : Rijksstudio (2012-2013, 125 000 images, puis près de 200 000), programme Open Access du Met (2017, 375 000 images en CC0), Louvre (480 000 notices, réserves comprises). Les visiteurs participent à l'enrichissement des données (étiquetage, transcription, annotation : Zooniverse, Wikimedia Commons, *Tag! You're It* du Brooklyn Museum). Les enjeux deviennent les licences des reproductions numériques. Engagement reflexion sur les biais coloniaux des catalogues (*Words Matter*) et les restitutions numériques (Benin Dialogue Group).
-- **2020, IA, personnalisation et pérennité.** Nous sommes en plein dedans mais le grand sujet est l'IA qui entre notament dans les catalogues et dans la médiation. L'unesco vient de sortir un rapport sur les usages en musée. 
+- **1970s, first developments.** Museums have to demonstrate their accountability for their collections: audit services appear, along with the first computer systems in universities and local authorities. In the United Kingdom, the Museum Documentation Association (MDA, 1977) produces standards, manuals and card-based cataloguing systems. The priority is inventory, control and accountability, and the first information specialists arrive in museums.
+- **1980s, microcomputing.** Computing becomes widespread, often through in-house systems, and roles become specialized. The first conference on collections management in museums takes place in 1987.
+- **1990s, information society and standardization.** Work on terminology and standards, creation of the Consortium for Computer Interchange of Museum Information (CIMI), an IT initiative for museums, European initiatives (EMII), convergence between museums, libraries and archives (GLAM). The largest museums set up documentation departments, and SPECTRUM is very widely adopted in the United Kingdom.
+- **2000s, mass digitization and web dissemination.** Government policies aim at access and public expectations grow. The shift is from a logic of inventory to a logic of information, with active systems oriented toward access and collaborations with the academic world.
+- **2010s, openness and participation.** Museums adopt Open Access and Open Data policies: Rijksstudio (2012-2013, 125,000 images, then nearly 200,000), the Met's Open Access program (2017, 375,000 images under CC0), the Louvre (480,000 records, reserves included). Visitors take part in enriching the data (tagging, transcription, annotation: Zooniverse, Wikimedia Commons, the Brooklyn Museum's *Tag! You're It*). The issues become the licences for digital reproductions. Reflection on the colonial biases of catalogues (*Words Matter*) and on digital restitutions (Benin Dialogue Group).
+- **2020s, AI, personalization and longevity.** We are right in the middle of it, but the big subject is AI, which is entering catalogues and mediation in particular. UNESCO has just released a report on its uses in museums.
 
 ===vvvvvv===
 
 ### Le numérique : copie ou réécriture ?
 
 * Cameron, Fiona, et Sarah Kenderdine, dir. 2010. Theorizing Digital Cultural Heritage : A Critical Discourse. MIT Press.
-* Drucker, Johanna. 2013. « Is There a “Digital” Art History? » Visual Resources 29 (1‑2): 5‑13. https://doi.org/10.1080/01973762.2013.761106.
+* Drucker, Johanna. 2013. « Is There a “Digital” Art History? » Visual Resources 29 (1‑2): 5‑13. https://doi.org/10.1080/01973762.2013.761106.
 * Bishop, Claire. 2018. « Against Digital Art History ». International Journal for Digital Art History, no 3 (juillet). https://doi.org/10.11588/dah.2018.3.49915.
 * Impett, Leonardo, et Fabian Offert. 2022. « There Is a Digital Art History ». *Visual Resources* 38 (2) : 186-209. https://doi.org/10.1080/01973762.2024.2362466.
 
 /** Notes **/
 
-Quand on photographie un tableau, on ne produit pas « le tableau en ligne ». On produit un objet nouveau, avec sa propre échelle, son propre cadrage, ses propres métadonnées et ses propres conditions d'accès. Le numérique reconfigure l'objet patrimonial (ce qu'on en voit, la manière dont on le décrit, les personnes qui y accèdent) au lieu de simplement le reproduire.
+When we photograph a painting, we do not produce "the painting online". We produce a new object, with its own scale, its own framing, its own metadata and its own conditions of access. The digital reconfigures the heritage object (what we see of it, the way we describe it, the people who have access to it) instead of simply reproducing it.
 
-Cameron et Kenderdine (2010) proposent une approche critique du patrimoine numérique et théorisent cette reconfiguration : comment les environnements numériques transforment l'objet, le visiteur et l'institution. 
+Cameron and Kenderdine (2010) propose a critical approach to digital heritage and theorize this reconfiguration: how digital environments transform the object, the visitor and the institution.
 
-En 2013, Johanna Drucker distinguait déjà une histoire de l'art « numérisée » d'une histoire de l'art « numérique », et constatait qu'aucune percée de recherche ne montrait encore que les méthodes numériques changent notre compréhension des objets.
+In 2013, Johanna Drucker already distinguished a "digitized" art history from a "digital" art history, and observed that no research breakthrough yet showed that digital methods change our understanding of objects.
 
-En 2018, Claire Bishop publie « Against Digital Art History ». Son argument est volontairement provocateur : l'histoire de l'art numérique a beaucoup investi dans la numérisation des images et dans les outils d'analyse visuelle, mais très peu dans l'interprétation. Bishop nous invite à ne pas confondre la quantité de données numérisées avec la qualité de l'analyse historique.
+In 2018, Claire Bishop published "Against Digital Art History". Her argument is deliberately provocative: digital art history has invested heavily in the digitization of images and in visual analysis tools, but very little in interpretation. Bishop invites us not to confuse the quantity of digitized data with the quality of historical analysis.
 
-Le numérique est un moyen, pas une fin.
+The digital is a means, not an end.
 
-Leonardo Impett et Fabian Offert reprennent sa question dans « There Is a Digital Art History ». Leur thèse est qu'une histoire de l'art numérique, au sens de Drucker, est bel et bien à l'horizon, grâce aux grands modèles de vision, mais pas de la manière attendue.
+Leonardo Impett and Fabian Offert take up her question in "There Is a Digital Art History". Their thesis is that a digital art history, in Drucker's sense, is indeed on the horizon, thanks to large vision models, but not in the way we expected.
 
-Ces modèles ont « vu » de vastes pans de la culture visuelle en ligne, qui privilégie un canon visuel exclusif, et ils renforcent ce canon par leur usage généralisé. La contribution de l'histoire de l'art numérique aujourd'hui est donc moins d'employer l'IA pour étudier les œuvres que d'étudier l'IA elle-même comme culture visuelle : comprendre, exposer et critiquer son idéologie visuelle. Là où Bishop s'inquiète de voir l'outil primer sur l'interprétation, Impett et Offert déplacent la question : l'outil devient lui-même un objet d'interprétation.
+These models have "seen" vast swaths of online visual culture, which privileges an exclusive visual canon, and they reinforce this canon through their widespread use. The contribution of digital art history today is therefore less to use AI to study works than to study AI itself as a visual culture: to understand, expose and criticize its visual ideology. Where Bishop worries about seeing the tool take precedence over interpretation, Impett and Offert shift the question: the tool itself becomes an object of interpretation.
 
 ===vvvvvv===
 
@@ -181,11 +183,11 @@ Ces modèles ont « vu » de vastes pans de la culture visuelle en ligne, qui pr
 
 /** Notes **/
 
-Rien n'est patrimoine « en soi ». Le patrimoine résulte d'un processus social et institutionnel, que l'on nomme la patrimonialisation : une société, à un moment donné, décide de ce qui mérite d'être conservé, décrit et transmis.
+Nothing is heritage "in itself". Heritage results from a social and institutional process, which we call heritagization (*patrimonialisation*): a society, at a given moment, decides what deserves to be preserved, described and transmitted.
 
-Ce point de départ constructiviste prépare la lecture critique du numérique que je vous proposerai. Numériser, c'est opérer une sélection supplémentaire, avec ses critères et ses angles morts. Je vous invite toujours à vous demander qui choisit, selon quels critères, et avec quelles absences ?
+This constructivist starting point prepares the critical reading of the digital that I will propose. To digitize is to carry out an additional selection, with its own criteria and blind spots. I always invite you to ask: who chooses, according to what criteria, and with what absences?
 
-On distingue différent types de patrimoines. 
+We can distinguish different types of heritage.
 
 ===vvvvvv===
 
@@ -195,11 +197,11 @@ On distingue différent types de patrimoines.
 
 /** Notes **/
 
-Le premier type est le plus intuitif : le patrimoine matériel, soit les objets, les œuvres, les bâtiments, les sites archéologiques et les paysages.
+The first type is the most intuitive: material heritage, that is, objects, artworks, buildings, archaeological sites and landscapes.
 
-Prenons l'exemple de Closer to Van Eyck, où le retable de Gand est documenté à très haute résolution avant, pendant et après sa restauration. Ce projet donne accès à la numérisation haute résolution, imagerie scientifique (infrarouge, radiographie, reflectance transformation imaging), photogrammétrie, modèles 3D. On peut zoomer jusqu'aux craquelures, observer le dessin sous-jacent et suivre les campagnes de restauration. C'est à la fois un instrument de recherche et un outil de médiation remarquable.
+Take the example of Closer to Van Eyck, where the Ghent Altarpiece is documented in very high resolution before, during and after its restoration. The project provides access to high-resolution digitization, scientific imaging (infrared, radiography, reflectance transformation imaging), photogrammetry and 3D models. One can zoom in to the cracks, observe the underdrawing and follow the restoration campaigns. It is both a research instrument and a remarkable mediation tool.
 
-Demandons-nous toutefois ce que fait cette reproduction. Elle donne accès aux personnes qui ne peuvent se rendre à Gand et permet l'étude, puisqu'elle rend visible ce que l'œil nu ne voit pas. Mais elle perd la matérialité et l'échelle : la dimension physique de l'objet, sa présence, son environnement, la manière dont il s'impose au corps du visiteur. Sur écran, le retable mesure une trentaine de centimètres; en réalité, plus de trois mètres. L'expérience n'est pas la même, mais ne s'annulent pas cependant.
+Let us ask, however, what this reproduction does. It gives access to people who cannot travel to Ghent and allows study, since it makes visible what the naked eye cannot see. But it loses materiality and scale: the physical dimension of the object, its presence, its environment, the way it imposes itself on the visitor's body. On screen, the altarpiece measures about thirty centimetres; in reality, more than three metres. The experience is not the same, but the two do not cancel each other out.
 
 ===vvvvvv===
 <!-- .slide:
@@ -216,11 +218,11 @@ https://ich.unesco.org/dive/constellation/?language=en
 
 /** Notes **/
 
-Le deuxième type est le patrimoine immatériel : pratiques, savoir-faire, traditions orales, rituels, musiques, langues. La Convention de l'UNESCO date de 2003, comme la Charte sur le patrimoine numérique. Ces deux textes forment des concepts jumeaux : la sauvegarde d'un côté, la conservation numérique de l'autre.
+The second type is intangible heritage: practices, know-how, oral traditions, rituals, music, languages. The UNESCO Convention dates from 2003, as does the Charter on the Preservation of Digital Heritage. These two texts form twin concepts: safeguarding on one side, digital preservation on the other.
 
-La difficulté change ici de nature. Le patrimoine immatériel est vivant : il n'existe que dans l'exécution, la transmission et la répétition. Enregistrer une performance la fige, filmer un rituel l'isole de son contexte, transcrire une tradition orale la sépare de sa voix. La documentation numérique produit des traces, mais la trace n'est pas la pratique. Les projets vont donc chercher des solutions pour faire vivre ces archives. 
+The difficulty changes in nature here. Intangible heritage is alive: it exists only in performance, transmission and repetition. Recording a performance freezes it, filming a ritual isolates it from its context, transcribing an oral tradition separates it from its voice. Digital documentation produces traces, but the trace is not the practice. Projects therefore look for solutions to keep these archives alive.
 
-Pour illustrer la visualisation de données dans ce champ, je propose la visualisation « constellation » du site de l'UNESCO, qui propose une navigation visuelle dans les éléments inscrits au patrimoine immateriel. Mais aussi le projet Palestine Open Maps, une carte produite hors institution. L'une est un inventaire institutionnel, l'autre une cartographie communautaire.
+To illustrate data visualization in this field, I suggest the "constellation" visualization on the UNESCO site, which offers visual navigation through the elements inscribed on the intangible heritage lists. But also the Palestine Open Maps project, a map produced outside any institution. One is an institutional inventory, the other a community cartography.
 
 ===vvvvvv===
 <!-- .slide:
@@ -234,11 +236,11 @@ data-background-iframe="https://ich.unesco.org/dive/constellation/?language=en" 
 
 /** Notes **/
 
-Le troisième type est le patrimoine documentaire et archivistique : archives, manuscrits, correspondances, sources primaires. C'est le terrain le plus ancien des humanités numériques, puisque la numérisation documentaire a précédé la modélisation des œuvres.
+The third type is documentary and archival heritage: archives, manuscripts, correspondence, primary sources. It is the oldest terrain of the digital humanities, since document digitization preceded the modelling of artworks.
 
-L'exemple canonique est l'édition savante en ligne. Van Gogh, The Letters, mis en ligne en 2009 par le Van Gogh Museum, présente la correspondance complète du peintre : chaque lettre dans sa langue originale, avec sa transcription, sa traduction, sa reproduction, ses annotations et des liens entre lettres, œuvres et personnes. On peut, par exemple, reconstituer la bibliothèque de Vincent ou consulter l'esquisse qu'il dessine en marge d'une lettre.
+The canonical example is the online scholarly edition. Van Gogh, The Letters, put online in 2009 by the Van Gogh Museum, presents the painter's complete correspondence: each letter in its original language, with its transcription, translation, reproduction, annotations, and links between letters, works and people. One can, for example, reconstruct Vincent's library or consult the sketch he draws in the margin of a letter.
 
-Cet exemple montre que le numérique transforme les méthodes de recherche, et pas seulement l'accès. Les éditions numériques de sources enrichies lient le texte, l'image et l'annotation. L'appareil savant (notes, index, concordances) devient une infrastructure interrogeable. La note de bas de page n'est plus à sens unique : c'est un lien qui se parcourt dans les deux directions, et à grande échelle.
+This example shows that the digital transforms research methods, and not only access. Digital editions of enriched sources link text, image and annotation. The scholarly apparatus (notes, indexes, concordances) becomes a queryable infrastructure. The footnote is no longer one-way: it is a link that can be followed in both directions, and at large scale.
 
 ===vvvvvv===
 <!-- .slide:
@@ -252,15 +254,15 @@ data-background-iframe="http://www.vangoghletters.org" data-background-interacti
 
 /** Notes **/
 
-Le quatrième type est le patrimoine numérique natif, différent du patrimoine numérisé : art numérique, œuvres variables, installations interactives, jeux vidéo, sites web, logiciels. 
+The fourth type is born-digital heritage, which differs from digitized heritage: digital art, variable works, interactive installations, video games, websites, software.
 
-Ce patrimoine n'a plus de support stable. Une installation vidéo existe par des composants matériels et logiciels qui deviennent obsolètes : un projecteur abandonné par son fabricant, un codec disparu, un système d'exploitation qui n'est plus maintenu. Une œuvre en ligne dépend du serveur qui l'héberge.
+This heritage no longer has a stable support. A video installation exists through hardware and software components that become obsolete: a projector discontinued by its manufacturer, a codec that has disappeared, an operating system that is no longer maintained. An online work depends on the server that hosts it.
 
-Les théoriciens de la conservation, comme Emmanuel Guez ici, ou le travail du ZKM à Karlsruhe sur la restauration de l'art électronique et numérique, en tirent une conséquence essentielle : conserver, c'est documenter les conditions d'existence de l'œuvre autant que l'objet lui-même. Que faut-il conserver : le code, la machine, le comportement, l'expérience ? Pour une œuvre variable, il faut documenter les versions, les paramètres et l'intention. Ce que le patrimoine matériel résout par l'objet, le patrimoine numérique natif doit le résoudre par la description.
+Conservation theorists, such as Emmanuel Guez here, or the work of the ZKM in Karlsruhe on the restoration of electronic and digital art, draw an essential consequence: to conserve is to document the conditions of existence of the work as much as the object itself. What should be preserved: the code, the machine, the behaviour, the experience? For a variable work, versions, parameters and intention must be documented. What material heritage solves through the object, born-digital heritage must solve through description.
 
-Un réflexe à garder pour votre propre recherche : vos matériaux numériques (données, scripts, sites) sont déjà du patrimoine numérique natif, et il est fragile.
+A reflex to keep for your own research: your digital materials (data, scripts, sites) are already born-digital heritage, and it is fragile.
 
-Cf. Guez 2019, et le travail du ZKM (https://zkm.de/en/restoration-of-electronic-and-digital-art).
+See Guez 2019, and the work of the ZKM (https://zkm.de/en/restoration-of-electronic-and-digital-art).
 
 ===vvvvvv===
 
@@ -276,25 +278,27 @@ The Great Lakes Research Alliance for the Study of Aboriginal Arts & Cultures (G
 
 /** Notes **/
 
-Le cinquième type est sans doute le plus sensible : les patrimoines communautaires et autochtones, c'est-à-dire les savoirs situés, les droits des communautés et la gouvernance des données.
+The fifth type is undoubtedly the most sensitive: community and Indigenous heritage, that is, situated knowledges, community rights and data governance.
 
-Le numérique peut reproduire des rapports de pouvoir coloniaux ou, au contraire, redistribuer l'autorité de description. Il les reproduit lorsqu'une institution numérise des collections constituées à l'époque coloniale et publie ses propres descriptions sans consultation, prolongeant ainsi l'acte d'appropriation initial. Il les redistribue lorsque la communauté reprend la main sur le catalogage, sur les conditions d'accès et sur la description.
+The digital can reproduce colonial power relations or, on the contrary, redistribute the authority of description. It reproduces them when an institution digitizes collections built in the colonial period and publishes its own descriptions without consultation, thereby extending the initial act of appropriation. It redistributes them when the community takes back control over cataloguing, conditions of access and description.
 
-L'article de Srinivasan, Becvar, Boast et Enote (2010) documente une collaboration avec la communauté zuni et montre qu'un objet n'a pas une mais plusieurs ontologies : ce qu'il est pour le musée n'est pas ce qu'il est pour la communauté. La « zone de contact » du musée numérique est alors un lieu où ces savoirs peuvent coexister plutôt que de s'écraser mutuellement.
+The article by Srinivasan, Becvar, Boast and Enote (2010) documents a collaboration with the Zuni community and shows that an object has not one but several ontologies: what it is for the museum is not what it is for the community. The "contact zone" of the digital museum is then a place where these knowledges can coexist rather than crush each other.
 
-Au Canada, la question est d'actualité, notamment avec les principes de la Coalition for Canadian Digital Heritage (2024). La dimension autochtone est incontournable. La Déclaration des Nations Unies sur les droits des peuples autochtones exige un consentement préalable, donné librement et en connaissance de cause, pour l'accès et la réutilisation. Les principes de gouvernance des données autochtones (CARE, PCAP®) redéfinissent ce que signifie une « collection ouverte ».
+In Canada, the question is topical, notably with the principles of the Coalition for Canadian Digital Heritage (2024). The Indigenous dimension is unavoidable. The United Nations Declaration on the Rights of Indigenous Peoples requires free, prior and informed consent for access and reuse. Indigenous data governance principles (CARE, OCAP®) redefine what an "open collection" means.
 
-les étiquettes de savoirs traditionnels (TK Labels) 
+Traditional Knowledge labels (TK Labels)
 
 GRASAC
 
-Site Passamaquoddy
+Passamaquoddy site
+
 ===vvvvvv===
 <!-- .slide:
 data-background-iframe="https://passamaquoddypeople.com/passamaquoddy-traditional-knowledge-labels
 " data-background-interactive class="stack"
 -->
 ===vvvvvv===
+
 #### Applications des humanités numériques
 
 - **Numériser et documenter** : imagerie scientifique (multispectrale, rayons X), modélisation 3D, reconnaissance de texte (OCR, HTR)
@@ -305,17 +309,17 @@ data-background-iframe="https://passamaquoddypeople.com/passamaquoddy-traditiona
 
 /** Notes **/
 
-Avant de cadrer la notion, un panorama de ce que font concrètement les humanités numériques en histoire de l'art, en muséologie et dans les institutions de mémoire. Je les regroupe en cinq grandes familles d'usages. Ce sont des repères, un même projet relève souvent de plusieurs familles.
+Before framing the notion, here is an overview of what the digital humanities concretely do in art history, museology and memory institutions. I group the uses into five major families. These are landmarks; a single project often belongs to several families.
 
-**Numériser et documenter.** L'imagerie scientifique (multispectrale, rayons X, infrarouge) permet d'analyser les pigments et de voir sous la couche picturale. La modélisation 3D sert à documenter des objets et à reconstituer des sites disparus. La reconnaissance de texte imprimé (OCR) et manuscrit (HTR, par exemple avec Transkribus) permet de transcrire et d'indexer de vastes corpus. Exemples vus plus tard : Closer to Van Eyck, Notre-Dame, Venice Time Machine.
+**Digitize and document.** Scientific imaging (multispectral, X-ray, infrared) makes it possible to analyze pigments and see beneath the paint layer. 3D modelling is used to document objects and reconstruct vanished sites. Printed text recognition (OCR) and handwritten text recognition (HTR, for example with Transkribus) make it possible to transcribe and index vast corpora. Examples seen later: Closer to Van Eyck, Notre-Dame, Venice Time Machine.
 
-**Décrire et structurer.** Il s'agit de transformer sources et collections en données puis de les structurer : éditions critiques enrichies (correspondances, carnets de dessins) avec annotations liées, bases de données reliées par des ontologies comme le CIDOC CRM, web sémantique et Linked Open Data (Schema.org, Europeana Data Model, Wikidata). On y range aussi l'enrichissement automatique des métadonnées. Exemples : Van Gogh, The Letters, PENSE, data.bnf.fr.
+**Describe and structure.** This means turning sources and collections into data and then structuring them: enriched critical editions (correspondence, sketchbooks) with linked annotations, databases connected by ontologies such as the CIDOC CRM, the semantic web and Linked Open Data (Schema.org, Europeana Data Model, Wikidata). This also includes automatic metadata enrichment. Examples: Van Gogh, The Letters, PENSE, data.bnf.fr.
 
-**Analyser.** Le calcul permet de traiter des corpus trop vastes pour une lecture individuelle. Pour les images : détection de styles, attribution automatique, reconnaissance de motifs iconographiques à grande échelle. Pour les personnes : modélisation des réseaux d'artistes, de collectionneurs et de marchands (prosopographie), afin de reconstituer des cercles de sociabilité. Pour l'espace : on va faire de la cartographie numérique pour géolocaliser des ateliers, parcours d'artistes, corpus d'oeuvres. Pour les textes : fouille de textes, détection d'entités nommées. Les musées analysent aussi les flux de visiteurs, les historiens retrace le chemin du regard sur une oeuvre. Exemples : Mapping Art Markets, Newspaper Navigator. 
+**Analyze.** Computation makes it possible to process corpora too vast for individual reading. For images: style detection, automatic attribution, recognition of iconographic motifs at scale. For people: modelling networks of artists, collectors and dealers (prosopography), in order to reconstruct circles of sociability. For space: digital mapping to geolocate studios, artists' itineraries, corpora of works. For texts: text mining, named entity detection. Museums also analyze visitor flows, and historians trace the path of the gaze across a work. Examples: Mapping Art Markets, Newspaper Navigator.
 
-**Donner accès, médiatiser, faire participer.** Cartographies dynamiques, frises interactives, graphes de provenance, expositions virtuelles et visites immersives. Côté publics : parcours personnalisés, contenus adaptatifs, gamification, interfaces conversationnelles pour l'accessibilité. Côté participation il y a de nombreuse initiative de crowdsourcing pour étiqueter, transcrire ou géolocaliser (Zooniverse). Exemples : Cleveland, MNBAQ, Cooper Hewitt, BAnQ.
+**Provide access, mediate, encourage participation.** Dynamic maps, interactive timelines, provenance graphs, virtual exhibitions and immersive visits. On the public side: personalized itineraries, adaptive content, gamification, conversational interfaces for accessibility. On the participation side, there are many crowdsourcing initiatives to tag, transcribe or geolocate (Zooniverse). Examples: Cleveland, MNBAQ, Cooper Hewitt, BAnQ.
 
-**Conserver et pérenniser.** Formats d'archivage à long terme, émulation logicielle, dépôt légal du web, documentation des conditions d'existence des œuvres numériques natives, archives communautaires. Les questions y sont la pérennité, mais aussi l'autorité de description : qui garde la main ? Exemples : Digital Benin, archives communautaires.
+**Conserve and sustain.** Long-term archival formats, software emulation, legal deposit of the web, documentation of the conditions of existence of born-digital works, community archives. The questions here are longevity, but also the authority of description: who keeps control? Examples: Digital Benin, community archives.
 
 ===vvvvvv===
 
@@ -323,7 +327,7 @@ Avant de cadrer la notion, un panorama de ce que font concrètement les humanit�
 
 /** Notes **/
 
-Ces projets présentent des enjeux, je vous propose d'en lister quelques uns pour vous donner des pistes de reflexions si vous êtes amenés à utiliser des outils numériques dans votre recherche. 
+These projects raise issues. I suggest listing a few of them to give you avenues for reflection in case you use digital tools in your research.
 
 ===vvvvvv===
 
@@ -335,13 +339,13 @@ Ces projets présentent des enjeux, je vous propose d'en lister quelques uns pou
 
 /** Notes **/
 
-Premier enjeu : la pérennité. Le constat est sévère : le numérique est le support le plus fragile que l'on ait inventé. Une tablette mésopotamienne vieille de quatre mille ans se lit encore. Une disquette de 1991 se lit difficilement. Un fichier dans un format propriétaire abandonné ne se lit peut-être plus du tout.
+First issue: longevity. The finding is harsh: the digital is the most fragile medium ever invented. A four-thousand-year-old Mesopotamian tablet can still be read. A 1991 floppy disk is hard to read. A file in an abandoned proprietary format may not be readable at all.
 
-On distingue trois familles d'obsolescence : celle des formats (un fichier devient illisible lorsqu'aucun logiciel ne le comprend), celle des logiciels (l'environnement d'exécution disparaît) et celle des matériels (plus rien ne permet de lire le support physique).
+We distinguish three families of obsolescence: formats (a file becomes unreadable when no software understands it), software (the execution environment disappears) and hardware (nothing remains that can read the physical medium).
 
-La seconde dimension est le coût. Stocker coûte peu, maintenir coûte cher. Migrer les formats, répliquer les copies, contrôler l'intégrité des fichiers et refondre les interfaces représentent un travail humain continu, et non une dépense unique. La numérisation 3D en est un bon exemple : coût de capture élevé, volumes massifs, obsolescence des formats presque assurée, chaîne de traitement à refaire tous les cinq à dix ans.
+The second dimension is cost. Storing is cheap, maintaining is expensive. Migrating formats, replicating copies, checking file integrity and rebuilding interfaces represent continuous human labour, not a one-time expense. 3D digitization is a good example: high capture cost, massive volumes, near-certain format obsolescence, a processing chain to redo every five to ten years.
 
-La conservation est un processus, pas un état. Une institution qui numérise sans plan de pérennité se contente de créer un problème futur.
+Conservation is a process, not a state. An institution that digitizes without a longevity plan merely creates a future problem.
 
 ===vvvvvv===
 
@@ -353,13 +357,13 @@ La conservation est un processus, pas un état. Une institution qui numérise sa
 
 /** Notes **/
 
-Deuxième enjeu : les droits et l'ouverture. Depuis les années 2010, un mouvement puissant encourage les institutions culturelles à ouvrir leurs collections : le Rijksmuseum, le Met avec son Open Access en 2017, le Smithsonian en 2020, et, pour les images du domaine public, les licences CC0 par lesquelles on renonce à l'ensemble des droits.
+Second issue: rights and openness. Since the 2010s, a powerful movement has encouraged cultural institutions to open their collections: the Rijksmuseum, the Met with its Open Access in 2017, the Smithsonian in 2020, and, for public domain images, CC0 licences by which all rights are waived.
 
-L'ouverture transforme la relation au public. Les collections ne sont plus seulement visitables, elles deviennent réutilisables par Wikipédia, par la recherche, par les artistes, par les entreprises et par les moteurs de recherche d'images. Les musées qui ont ouvert constatent souvent un effet de retour : trafic, visibilité, nouvelles collaborations.
+Openness transforms the relationship with the public. Collections are no longer only visitable, they become reusable by Wikipedia, by research, by artists, by companies and by image search engines. Museums that have opened up often observe a feedback effect: traffic, visibility, new collaborations.
 
-Il faut cependant lire l'ouverture avec les lunettes critiques de la première partie. Ouvrir ne règle ni la qualité des descriptions ni les droits des communautés. Une collection ouverte avec des métadonnées médiocres, coloniales ou lacunaires propage ces défauts à grande échelle. Pourtant ces métadonnées ne doivent pas non plus être cachées, mais leur problématique doivent être adressée et réparée. 
+However, openness must be read through the critical lenses of the first part. Opening up settles neither the quality of descriptions nor the rights of communities. A collection opened with poor, colonial or lacunary metadata spreads these flaws at scale. Yet this metadata should not be hidden either; rather, its problems must be addressed and repaired.
 
-Une référence utile : Hamilton et Saunderson, *Open Licensing for Cultural Heritage* (2017), un guide pragmatique sur les licences adaptées aux collections.
+A useful reference: Hamilton and Saunderson, *Open Licensing for Cultural Heritage* (2017), a pragmatic guide to licences suited to collections.
 
 ===vvvvvv===
 
@@ -371,17 +375,17 @@ RRN : Reciprocal Research Network, Musée anthropologique UBC https://rrncommuni
 
 /** Notes **/
 
-Troisième enjeu : l'éthique, la restitution et les savoirs situés. Dans la meme vague que GRASAC, le Reciprocal Research Network (RRN), a été développé à partir du Musée d'anthropologie de l'Université de la Colombie-Britannique.
+Third issue: ethics, restitution and situated knowledges. In the same wave as GRASAC, the Reciprocal Research Network (RRN) was developed out of the Museum of Anthropology at the University of British Columbia.
 
-Son principe est celui d'un portail qui rassemble en ligne des œuvres autochtones dispersées dans des institutions du monde entier. Un objet peut être conservé physiquement à Berlin ou à New York et documenté à Vancouver, dans une fiche partagée. La communauté source, les institutions et les chercheurs collaborent autour de la description.
+Its principle is that of a portal that gathers online Indigenous works scattered across institutions around the world. An object can be physically held in Berlin or New York and documented in Vancouver, in a shared record. The source community, the institutions and the researchers collaborate around the description.
 
-Le RRN montre le numérique comme outil de reconstitution d'un ensemble dispersé, dispersion qui est souvent le produit de la colonisation. Une communauté séparée de ses objets peut retrouver un accès documentaire à l'ensemble de son patrimoine, où qu'il soit conservé.
+The RRN shows the digital as a tool for reconstituting a dispersed whole, a dispersal that is often the product of colonization. A community separated from its objects can regain documentary access to its entire heritage, wherever it is held.
 
-Le point critique est que cela laisse ouvertes les questions de la restitution physique et de l'autorité de description. Un objet en ligne n'est pas un objet restitué. Le numérique peut adoucir, différer ou accélérer les négociations de restitution, mais il ne les remplace jamais. L'autorité de description reste elle aussi à négocier : qui rédige la fiche, qui la valide, qui peut la corriger ?
+The critical point is that this leaves open the questions of physical restitution and of the authority of description. An object online is not a restituted object. The digital can soften, defer or accelerate restitution negotiations, but it never replaces them. The authority of description also remains to be negotiated: who writes the record, who validates it, who can correct it?
 
-Je reprends ici la distinction posée en première partie : reconfigurer n'est pas restaurer. Le numérique déplace les rapports de force, et il nous revient de décider dans quel sens.
+Here I return to the distinction set out in the first part: reconfiguring is not restoring. The digital shifts power relations, and it is up to us to decide in which direction.
 
-Il est important de s'interesser à la notion de Digital Labor articulée dès le début des années 2010, ce travail invisible, mais qui se manifeste au travers de nos traces numériques. Son émergence formule une critique de la patrimonialisation des contenus générés par les utilisateurs, de l’embrigadement marchand de l’effervescence des commons qui finit par nourrir les profits des industriels. 
+It is important to take an interest in the notion of Digital Labor, articulated from the early 2010s: this invisible work that manifests itself through our digital traces. Its emergence formulates a critique of the heritagization of user-generated content, of the commercial enlistment of the effervescence of the commons, which ends up feeding the profits of industrial players.
 
 ===vvvvvv===
 
@@ -394,15 +398,15 @@ Belteki, Rees et Sichani. 2025. « Datafication and cultural heritage collection
 
 /** Notes **/
 
-Quatrième enjeu : les infrastructures et la datafication. Derrière chaque « collection en ligne », il y a une chaîne : un système de gestion, des serveurs, des formats d'échange, des portails. Ce sont ces infrastructures qui produisent, stockent et partagent les données patrimoniales, et elles ne sont pas neutres.
+Fourth issue: infrastructures and datafication. Behind every "online collection" there is a chain: a management system, servers, exchange formats, portals. These infrastructures produce, store and share heritage data, and they are not neutral.
 
-Belteki, Rees et Sichani (2025) le montrent bien : les infrastructures de données patrimoniales formatent ce qu'on peut dire. Le catalogue, la base de données et le portail relèvent de choix de modélisation, et non d'évidences techniques. Un champ « culture » plutôt qu'un champ « nation », un champ unique pour le « créateur » plutôt que des rôles multiples, la présence ou l'absence d'un champ pour les communautés sources : chaque décision de schéma est une décision épistémologique.
+Belteki, Rees and Sichani (2025) show this well: heritage data infrastructures shape what can be said. The catalogue, the database and the portal result from modelling choices, not technical givens. A "culture" field rather than a "nation" field, a single field for the "creator" rather than multiple roles, the presence or absence of a field for source communities: every schema decision is an epistemological decision.
 
-La formule à retenir : ce qui n'a pas de champ n'a pas de place. Si votre base ne prévoit pas de champ pour une information, celle-ci n'existera pas dans le système. Elle disparaîtra du portail, de la recherche, de l'agrégateur national, puis des modèles entraînés sur ces données.
+The formula to remember: what has no field has no place. If your database does not provide a field for a piece of information, that information will not exist in the system. It will disappear from the portal, from search, from the national aggregator, and then from the models trained on this data.
 
-Turner (2016), sur l'informatisation des catalogues du Smithsonian, en offre une illustration historique : les contraintes techniques des années 1960 et 1970 ont durablement façonné ce que le musée peut dire de ses objets aujourd'hui.
+Turner (2016), on the computerization of the Smithsonian's catalogues, offers a historical illustration: the technical constraints of the 1960s and 1970s durably shaped what the museum can say about its objects today.
 
-L'infrastruture pose aussi la question de l'écologie et la matérialité du numérique. Stockage, calcul, IA : il est important de se questionner sur le coût énergétique et matériel de son projet.
+Infrastructure also raises the question of the ecology and materiality of the digital. Storage, computing, AI: it is important to ask about the energy and material cost of your project.
 
 ===vvvvvv===
 
@@ -416,15 +420,15 @@ Doerr, Martin. 2009. « Ontologies for Cultural Heritage ». Bruseker, Carboni e
 
 /** Notes **/
 
-Cinquième enjeu, le plus technique, que j'essaierai de rendre concret : la modélisation et l'interopérabilité.
+Fifth issue, the most technical, which I will try to make concrete: modelling and interoperability.
 
-Interopérer, c'est décrire de manière à ce que d'autres systèmes, et pas seulement des humains, puissent comprendre. Cela suppose des langages communs. Trois familles d'outils se distinguent : les ontologies, dont le CIDOC CRM (norme ISO 21127), qui modélise les entités du monde patrimonial (objets, personnes, événements, lieux, temps) et leurs relations; les vocabulaires contrôlés, c'est-à-dire les listes d'autorité et les thésaurus; et les standards d'images, notamment IIIF, qui permet d'échanger des images haute résolution entre institutions.
+To interoperate is to describe in such a way that other systems, and not only humans, can understand. This requires common languages. Three families of tools stand out: ontologies, including the CIDOC CRM (ISO standard 21127), which models the entities of the heritage world (objects, people, events, places, time) and their relations; controlled vocabularies, that is, authority lists and thesauri; and image standards, notably IIIF, which makes it possible to exchange high-resolution images between institutions.
 
-Le point critique est que modéliser, c'est prendre position sur ce qu'est un objet, un événement, une attribution. Le CIDOC CRM conçoit la création comme un événement qui relie un acteur, un objet, un lieu et une date. C'est une position philosophique, pas seulement un schéma technique.
+The critical point is that to model is to take a position on what an object, an event, an attribution is. The CIDOC CRM conceives creation as an event that links an actor, an object, a place and a date. This is a philosophical position, not merely a technical schema.
 
-Interopérer suppose en effet d'accepter une structure commune, parfois au prix de nuances locales : tout cela doit se plier au modèle commun pour circuler. Mais en même temps, c'est le seul moyen de rendre ces données utilisables et trouvables. 
+Interoperating indeed requires accepting a common structure, sometimes at the price of local nuances: everything must conform to the common model in order to circulate. But at the same time, it is the only way to make this data usable and findable.
 
-Posez-vous la questions de comment publier votre travail pour qu'il soit utilisble par d'autres personnes. C'est le fondement de la sciences et ce qui permet les avancées. 
+Ask yourself how to publish your work so that it can be used by other people. This is the foundation of science and what allows advances to happen.
 
 ===vvvvvv===
 
@@ -436,17 +440,18 @@ Posez-vous la questions de comment publier votre travail pour qu'il soit utilisb
 
 /** Notes **/
 
-Et le dernier enjeux qui rejoins certains deja cité. 
+And the last issue, which joins some already mentioned.
 
-Premier énoncé : ce qui n'est pas numérisé n'existe pas en ligne. Rappelons-nous la patrimonialisation : tout tri crée des absences. Le web patrimonial hérite de ces tris, et en ajoute.
+First statement: what is not digitized does not exist online. Let us remember heritagization: every sorting creates absences. The heritage web inherits these sortings, and adds its own.
 
-Deuxième énoncé : ce qui n'est pas décrit n'est pas trouvable. Un objet numérisé sans métadonnées est une image orpheline, invisible à la recherche. La description est la condition d'existence en ligne.
+Second statement: what is not described cannot be found. A digitized object without metadata is an orphan image, invisible to search. Description is the condition of existence online.
 
-Il est important de documenter l'incertitude et les lacunes, ca fait partie du travail patrimonial : dire ce que l'on ne sait pas, signaler les silences, critiquer ses propres données. 
+It is important to document uncertainty and gaps; this is part of heritage work: saying what we do not know, signalling silences, criticizing our own data.
 
-Troisième énoncé : les modèles d'IA héritent des biais des données. Un modèle de reconnaissance d'images ou un modèle génératif, entraîné sur un corpus lacunaire qui surreprésente l'art occidental, les artistes masculins et les collections déjà bien cataloguées, reproduira et amplifiera ces déséquilibres.
+Third statement: AI models inherit the biases of the data. An image recognition model or a generative model, trained on a lacunary corpus that overrepresents Western art, male artists and collections that are already well catalogued, will reproduce and amplify these imbalances.
 
 ===vvvvvv===
+
 ## Conclusion
 
 - Ouvrir une collection ne suffit pas : il faut la décrire, la relier et la maintenir
@@ -456,9 +461,9 @@ Troisième énoncé : les modèles d'IA héritent des biais des données. Un mod
 
 /** Notes **/
 
-Quatre idées à retenir de cette première partie.
+Four ideas to take away from this first part.
 
-Ouvrir une collection ne suffit pas : il faut aussi la décrire, la relier et la maintenir. Chaque projet fait des choix de modélisation, et ces choix déterminent ce qu'on pourra y trouver. L'IA déplace les questions de responsabilité sur la description : qui valide, qui corrige, qui répond ? Enfin, les relations entre institutions et équipes de recherche font partie de l'infrastructure, comme l'a montré le cas de Venise.
+Opening a collection is not enough: it must also be described, linked and maintained. Every project makes modelling choices, and these choices determine what we will be able to find in it. AI shifts questions of responsibility onto description: who validates, who corrects, who answers? Finally, relations between institutions and research teams are part of the infrastructure, as the case of Venice showed.
 
 ===vvvvvv===    
 
@@ -490,26 +495,27 @@ Prot, Myriam. 2003. « Naissance du projet Cim@ise de refonte du site Internet d
 
 /** Notes **/
 
-Ces références sont celles sur lesquelles je me suis appuyée. Les deux premières (Cameron et Kenderdine, Srinivasan et collègues) constituent un bon point d'entrée théorique. Belteki, Rees et Sichani et Doerr éclairent plus particulièrement les enjeux 4 et 5.
+These are the references I relied on. The first two (Cameron and Kenderdine, Srinivasan and colleagues) are a good theoretical entry point. Belteki, Rees and Sichani and Doerr shed particular light on issues 4 and 5.
 
 ===vvvvvv===
 
 <!-- .slide: class="text-small" -->
+
 ## Où discuter, où publier
 
-| Communauté | Rôle |
-|-----------|------|
-| **ICOM, CIDOC** | Comité international pour la documentation des musées |
-| **CIDOC CRM SIG** | Évolution de l'ontologie de référence du patrimoine |
-| **Consortium IIIF** | Interopérabilité des images |
-| **GLAM-Wiki** | Collaboration entre institutions patrimoniales et projets Wikimedia |
-| **Huma-Num** | Infrastructure française pour les sciences humaines et sociales |
-| **Time Machine** | Réseau européen de numérisation et de modélisation |
-| **ADHO, CSDH-SCHN** | Organisations des humanités numériques |
+| Communauté          | Rôle                                                         |
+| ------------------- | ------------------------------------------------------------ |
+| **ICOM, CIDOC**     | Comité international pour la documentation des musées        |
+| **CIDOC CRM SIG**   | Évolution de l'ontologie de référence du patrimoine          |
+| **Consortium IIIF** | Interopérabilité des images                                  |
+| **GLAM-Wiki**       | Collaboration entre institutions patrimoniales et projets Wikimedia |
+| **Huma-Num**        | Infrastructure française pour les sciences humaines et sociales |
+| **Time Machine**    | Réseau européen de numérisation et de modélisation           |
+| **ADHO, CSDH-SCHN** | Organisations des humanités numériques                       |
 
 /** Notes **/
 
-Une communauté de pratique se reconnaît à ses lieux de discussion (listes, groupes de travail, conférences) et à ses lieux de publication. Voici ceux qui nous concernent le plus. Si vous souhaitez poursuivre l'un de ces sujets, ce sont autant de portes d'entrée.
+A community of practice is recognized by its places of discussion (lists, working groups, conferences) and its places of publication. Here are those that concern us most. If you wish to pursue one of these subjects, each is an entry point.
 
 ===vvvvvv===
 
@@ -524,7 +530,7 @@ Une communauté de pratique se reconnaît à ses lieux de discussion (listes, gr
 
 /** Notes **/
 
-Ces laboratoires montrent que l'histoire de l'art numérique s'institutionnalise à partir du milieu des années 2010. À Montréal, l'Ouvroir d'histoire de l'art et de muséologie numériques, fondé en 2021, s'inscrit dans ce mouvement.
+These laboratories show that digital art history became institutionalized from the mid-2010s. In Montréal, the Ouvroir d'histoire de l'art et de muséologie numériques, founded in 2021, is part of this movement.
 
 ===>>>>>>===
 
@@ -535,9 +541,9 @@ Ces laboratoires montrent que l'histoire de l'art numérique s'institutionnalise
 
 /** Notes **/
 
-Voyons maintenant comment ces enjeux se manifestent concrètement. Le sigle GLAM désigne les galeries, les bibliothèques, les archives et les musées, et le « + » introduit par la maison Mona dont votre professeure, signale que le périmètre s'élargit à d'autres institutions de mémoire. Je parcourrai les bibliothèques, les archives et les musées, puis des projets communautaires et le mouvement Open GLAM. Pour chaque cas, je vous invite à repérer quel enjeu est en jeu.
+Let us now see how these issues manifest concretely. The acronym GLAM stands for galleries, libraries, archives and museums, and the "+", introduced by Maison Mona, as your professor notes, signals that the scope extends to other memory institutions. I will go through libraries, archives and museums, then community projects and the Open GLAM movement. For each case, I invite you to spot which issue is at stake.
 
-Pour un panorama d'outils et de méthodes, voir le GLAM Workbench de Tim Sherratt :
+For an overview of tools and methods, see Tim Sherratt's GLAM Workbench:
 
 Sherratt, Tim. (2025). GLAM Workbench (version v2.0.0). Zenodo. https://doi.org/10.5281/zenodo.15597489 
 
@@ -555,11 +561,11 @@ Données ouvertes : jeux de données BAnQ sur le portail Données Québec
 
 /** Notes **/
 
-BAnQ numérique, créée en 2015 dans le cadre du Plan culturel numérique du Québec, est la porte d'entrée en ligne du patrimoine documentaire québécois. Elle donne accès gratuitement à des millions de documents : journaux (de 1764 à nos jours), revues, cartes et plans, registres de l'état civil, archives de notaires, images, partitions, enregistrements audio et vidéo.
+BAnQ numérique, created in 2015 as part of the Plan culturel numérique du Québec, is the online gateway to Quebec's documentary heritage. It gives free access to millions of documents: newspapers (from 1764 to today), magazines, maps and plans, civil registry records, notarial archives, images, scores, and audio and video recordings.
 
-BAnQ publie aussi ses jeux de données sur le portail gouvernemental Données Québec.
+BAnQ also publishes its datasets on the government portal Données Québec.
 
-Enfin, au titre du dépôt légal, BAnQ collecte le web québécois. Il s'agit de patrimoine numérique natif, encadré par la Loi sur la Bibliothèque et Archives nationales du Québec. Vos propres publications numériques en font déjà partie.
+Finally, under legal deposit, BAnQ collects the Quebec web. This is born-digital heritage, governed by the Loi sur la Bibliothèque et Archives nationales du Québec. Your own digital publications are already part of it.
 
 ===vvvvvv===
 
@@ -567,13 +573,13 @@ Gutenberg, Gallica : deux modèles d'accès massif, deux modèles de description
 
 /** Notes **/
 
-Deux bibliothèques numériques, deux philosophies de la description.
+Two digital libraries, two philosophies of description.
 
-Le projet Gutenberg naît le 4 juillet 1971, lorsque Michael Hart saisit la Déclaration d'indépendance des États-Unis sur l'ordinateur central auquel il a accès à l'Université de l'Illinois. Un choix de format définit le projet : des textes en simple ASCII, lisibles par n'importe quelle machine. Le travail repose sur des bénévoles et, depuis 2000, sur Distributed Proofreaders, une relecture répartie entre de nombreux volontaires, qui est l'un des premiers exemples de crowdsourcing. Le texte est privilégié, au prix de la mise en page, des notes et de l'appareil critique, qui se prêtent mal au texte brut.
+Project Gutenberg was born on July 4, 1971, when Michael Hart typed the United States Declaration of Independence into the mainframe he had access to at the University of Illinois. One format choice defines the project: texts in plain ASCII, readable by any machine. The work relies on volunteers and, since 2000, on Distributed Proofreaders, a proofreading effort spread across many volunteers, which is one of the first examples of crowdsourcing. Text is privileged, at the expense of layout, notes and critical apparatus, which do not lend themselves well to plain text.
 
-Gallica, la bibliothèque numérique de la BnF, est ouverte au public à la fin de 1997, avec quelques milliers de textes consultables seulement en mode image. Une nouvelle version, en 2000, ajoute le mode texte. Le basculement vers la reconnaissance optique de caractères accompagne ensuite la numérisation de masse, à partir du milieu des années 2000. Gallica part donc du document tel qu'il se présente, avec sa mise en page et son support, et enrichit progressivement l'accès au texte.
+Gallica, the BnF's digital library, opened to the public at the end of 1997, with a few thousand texts viewable only in image mode. A new version in 2000 added text mode. The shift to optical character recognition then accompanied mass digitization, from the mid-2000s. Gallica therefore starts from the document as it presents itself, with its layout and its medium, and progressively enriches access to the text.
 
-L'un privilégie la lisibilité et la réutilisation du texte, l'autre la fidélité au document. Ce sont deux choix de description, donc deux manières de configurer ce que l'on peut faire avec les sources. Ils rappellent l'enjeu 4 : le format est déjà une décision.
+One privileges the readability and reuse of the text, the other fidelity to the document. These are two choices of description, hence two ways of configuring what can be done with the sources. They recall issue 4: the format is already a decision.
 
 ===vvvvvv===
 
@@ -585,19 +591,19 @@ Benjamin Charles Germain Lee, Innovator in Residence 2020, LC Labs
 
 /** Notes **/
 
-[À FAIRE : fournir l'image ../img/newspapernavigator.png.]
+[TO DO: provide the image ../img/newspapernavigator.png.]
 
-Newspaper Navigator est un projet mené en 2020 par Benjamin Charles Germain Lee, alors « Innovator in Residence » au LC Labs, le laboratoire d'expérimentation de la Library of Congress.
+Newspaper Navigator is a project led in 2020 by Benjamin Charles Germain Lee, then "Innovator in Residence" at LC Labs, the Library of Congress's experimentation lab.
 
-- Matière : environ 16,3 millions de pages de journaux historiques de Chronicling America, programme de numérisation mené par la Library of Congress et le National Endowment for the Humanities (NEH). Ces pages sont numérisées avec reconnaissance de texte (OCR), mais les images n'y sont pas repérées.
-- Méthode : un modèle d'apprentissage automatique, entraîné sur les annotations de bénévoles du projet Beyond Words (2017), extrait photographies, illustrations, cartes, bandes dessinées, caricatures, titres et publicités.
-- Résultat : un jeu de données publié en mai 2020 et une interface de recherche par similarité visuelle. On peut chercher « les photos qui ressemblent à celle-ci », et non seulement par mots-clés. Les images sont dans le domaine public.
+- Material: about 16.3 million pages of historical newspapers from Chronicling America, a digitization program run by the Library of Congress and the National Endowment for the Humanities (NEH). These pages are digitized with text recognition (OCR), but the images are not identified in them.
+- Method: a machine learning model, trained on annotations by volunteers of the Beyond Words project (2017), extracts photographs, illustrations, maps, comics, cartoons, headlines and advertisements.
+- Result: a dataset published in May 2020 and a search interface based on visual similarity. One can search for "photos that look like this one", and not only by keywords. The images are in the public domain.
 
-C'est un bel exemple de crowdsourcing au service de l'apprentissage automatique : le travail des bénévoles devient le jeu d'entraînement du modèle, et il en résulte un accès inédit à la culture visuelle de la presse américaine.
+It is a fine example of crowdsourcing serving machine learning: the volunteers' work becomes the model's training set, and the result is unprecedented access to the visual culture of the American press.
 
-Le point critique : Lee publie lui-même une « archéologie des données » (*Compounded Mediation*, DHQ) qui montre comment la page imprimée est transformée, décontextualisée et biaisée à chaque étape de la chaîne : numérisation, recadrage, reconnaissance, classification. Le chercheur qui conçoit l'outil documente ses limites avec lucidité, ce qui correspond exactement à la posture évoquée à l'enjeu 6.
+The critical point: Lee himself publishes a "data archaeology" (*Compounded Mediation*, DHQ) that shows how the printed page is transformed, decontextualized and biased at each step of the chain: digitization, cropping, recognition, classification. The researcher who designs the tool documents its limits with lucidity, which corresponds exactly to the stance evoked in issue 6.
 
-**Question** : quand un modèle d'IA décrit une collection, qui est responsable des erreurs et des biais des métadonnées produites ?
+**Question**: when an AI model describes a collection, who is responsible for the errors and biases of the metadata produced?
 
 ===vvvvvv===
 
@@ -609,15 +615,15 @@ En ligne depuis 2011
 
 /** Notes **/
 
-[À FAIRE : fournir l'image ../img/databnf.png.]
+[TO DO: provide the image ../img/databnf.png.]
 
-- Principe : rassembler des données issues de plusieurs systèmes (catalogue général en MARC, archives et manuscrits en EAD, Gallica) et en faire des pages et des données structurées reliées entre elles.
-- Les identifiants et les fichiers d'autorité sont la base du dispositif.
-- Les données sont diffusées en RDF sous Licence ouverte, avec des API et un point d'accès SPARQL. La BnF organise un hackathon annuel.
+- Principle: gather data from several systems (the general catalogue in MARC, archives and manuscripts in EAD, Gallica) and turn it into pages and structured data linked together.
+- Identifiers and authority files are the basis of the system.
+- The data is distributed in RDF under an open licence (Licence ouverte), with APIs and a SPARQL endpoint. The BnF organizes an annual hackathon.
 
-Lien avec la première partie : c'est un exemple concret de modélisation et d'interopérabilité (enjeu 5).
+Link with the first part: this is a concrete example of modelling and interoperability (issue 5).
 
-**Question** : qu'est-ce qu'on gagne et qu'est-ce qu'on perd quand on passe de la « notice » à la « donnée » ?
+**Question**: what do we gain and what do we lose when we move from the "record" to the "data"?
 
 ===vvvvvv===
 
@@ -634,12 +640,12 @@ https://edu.ge.ch/site/ressources-enseignement-histoire/non-classe/venice-time-m
 
 /** Notes **/
 
-- Objectif : transformer environ 80 km de documents d'archives, couvrant mille ans d'histoire vénitienne, en système d'information ouvert.
-- Dispositif : une chaîne de numérisation installée dans les Archives, une méthode de numérisation, de métadonnées et d'annotation définie avec les archivistes, et des outils de reconnaissance de l'écriture manuscrite.
-- Principe : images diffusées sous licence ouverte; documents numérisés remis aux Archives pour leur conservation.
-- Premiers résultats annoncés en 2017 : accès à des centaines de milliers de documents numérisés.
+- Objective: to turn about 80 km of archival documents, covering a thousand years of Venetian history, into an open information system.
+- Set-up: a digitization chain installed in the Archives, a method of digitization, metadata and annotation defined with the archivists, and handwriting recognition tools.
+- Principle: images distributed under an open licence; digitized documents returned to the Archives for their preservation.
+- First results announced in 2017: access to hundreds of thousands of digitized documents.
 
-Point critique : en septembre 2019, la collaboration entre l'EPFL et les Archives de Venise a été suspendue temporairement (communiqué de l'organisation Time Machine). Un projet de grande échelle dépend autant de relations institutionnelles que de technologies.
+Critical point: in September 2019, the collaboration between EPFL and the Venice Archives was temporarily suspended (statement by the Time Machine organization). A large-scale project depends as much on institutional relations as on technologies.
 
 ===vvvvvv===
 
@@ -649,7 +655,7 @@ Point critique : en septembre 2019, la collaboration entre l'EPFL et les Archive
 
 /** Notes **/
 
-PENSE est une plateforme pour publier des sources en histoire de l'art avec leurs annotations. Le contraste avec Venice est instructif : ici, l'échelle est modeste, l'édition est savante et la description est fine. Ce projet illustre le modèle des sources enrichies évoqué avec Van Gogh, The Letters.
+PENSE is a platform for publishing sources in art history with their annotations. The contrast with Venice is instructive: here, the scale is modest, the edition is scholarly and the description is fine-grained. This project illustrates the enriched sources model mentioned with Van Gogh, The Letters.
 
 ===vvvvvv===
 
@@ -662,13 +668,13 @@ PENSE est une plateforme pour publier des sources en histoire de l'art avec leur
 
 /** Notes **/
 
-Le Census, nous l'avons déjà croisé en introduction : fiches cartonnées à l'origine, base de données dès les années 1980, en ligne aujourd'hui. C'est l'une des plus anciennes bases savantes d'histoire de l'art encore vivantes, ce qui montre que la pérennité est possible lorsqu'une communauté porte le projet.
+We already came across the Census in the introduction: index cards at the outset, a database from the 1980s, online today. It is one of the oldest scholarly art history databases still alive, which shows that longevity is possible when a community carries the project.
 
-Mapping Art Markets in Europe 1500-1800 relève de l'histoire de l'art quantitative : cartographier des données de ventes et de circulation pour comprendre le marché de l'art ancien. Le numérique y sert d'instrument d'analyse économique et spatiale.
+Mapping Art Markets in Europe 1500-1800 belongs to quantitative art history: mapping sales and circulation data to understand the early modern art market. The digital serves there as an instrument of economic and spatial analysis.
 
-Van Gogh, The Letters et le Blake Archive sont les deux références classiques de l'édition numérique de sources, l'une pour les lettres, l'autre pour les manuscrits illustrés de Blake.
+Van Gogh, The Letters and the Blake Archive are the two classic references for digital editions of sources, one for letters, the other for Blake's illustrated manuscripts.
 
-ResearchSpace, avec le projet Late Hokusai, est une plateforme de recherche en données liées. Il met en pratique le CIDOC CRM dont nous avons parlé, pour relier les œuvres, les archives et les lieux de production de Hokusai.
+ResearchSpace, with the Late Hokusai project, is a research platform based on linked data. It puts into practice the CIDOC CRM we talked about, to link Hokusai's works, archives and places of production.
 
 ===vvvvvv===
 
@@ -690,14 +696,14 @@ ResearchSpace, avec le projet Late Hokusai, est une plateforme de recherche en d
 
 /** Notes **/
 
-- **1992** : en France, la base Joconde sur Minitel (3614 Joconde) compte plus de 120 000 descriptions de peintures, dessins et gravures dans plus de 60 musées.
-- **Fin 1994** : une vingtaine de musées ont un site web; plus de 70 en février 1995, plus de 130 en mai, plus de 200 début 1996. L'année 1996 est un point de bascule : tous les musées nationaux canadiens et la plupart des musées provinciaux sont en ligne.
-- **1994** : le musée des Arts et Métiers investit le web, et l'exposition *Le Siècle des Lumières dans les musées de France* (ministère de la Culture, INRIA) propose une dimension pédagogique et l'idée d'un musée virtuel.
-- **2004-2008** : émergence du web social.
+- **1992**: in France, the Joconde database on Minitel (3614 Joconde) holds more than 120,000 descriptions of paintings, drawings and prints from more than 60 museums.
+- **End of 1994**: about twenty museums have a website; more than 70 in February 1995, more than 130 in May, more than 200 in early 1996. The year 1996 is a tipping point: all Canadian national museums and most provincial museums are online.
+- **1994**: the Musée des Arts et Métiers moves onto the web, and the exhibition *Le Siècle des Lumières dans les musées de France* (Ministry of Culture, INRIA) offers an educational dimension and the idea of a virtual museum.
+- **2004-2008**: emergence of the social web.
 
-Ces débuts se font souvent sans personnel qualifié, avec un recours fréquent à des prestataires et à des logiciels libres pour assurer la continuité. Les soutiens institutionnels viennent de la Direction des musées de France, de la RMN et du plan gouvernemental de 1998 pour la société de l'information.
+These beginnings often happen without qualified staff, with frequent recourse to service providers and free software to ensure continuity. Institutional support comes from the Direction des musées de France, the RMN and the government plan of 1998 for the information society.
 
-Notons le choix d'interface, que les chercheurs appellent *generous interface* : une interface qui expose d'emblée la richesse de la collection et donne à voir les objets et leurs relations dès la page d'accueil, au lieu d'une boîte de recherche vide. Elle ne demande pas à l'usager ce qu'il cherche, elle lui montre ce qui existe.
+Note the interface choice that researchers call the *generous interface*: an interface that immediately exposes the richness of the collection and shows objects and their relations from the home page, instead of an empty search box. It does not ask users what they are looking for, it shows them what exists.
 
 ===vvvvvv===
 
@@ -720,28 +726,28 @@ Voir : <https://web.archive.org/web/*/https://www.louvre.fr>
 
 /** Notes **/
 
-Le cas du Louvre permet de suivre trente ans d'évolution : de la vitrine au service (billetterie, boutique), puis au catalogue exhaustif.
+The Louvre case lets us follow thirty years of evolution: from showcase to service (ticketing, shop), then to the exhaustive catalogue.
 
-Trois moments méritent d'être soulignés. En 1994, c'est un site indépendant, Web-Louvre, qui pousse le musée à occuper le web : l'initiative vient de l'extérieur. En 2000, les visites en ligne égalent les visites physiques, ce qui change le statut du site, qui n'est plus un accessoire. Enfin, en 2021, collections.louvre.fr ouvre plus de 480 000 notices, réserves comprises, ce qui rend visible ce qui ne l'avait jamais été.
+Three moments deserve emphasis. In 1994, it is an independent site, Web-Louvre, that pushes the museum to occupy the web: the initiative comes from outside. In 2000, online visits equal physical visits, which changes the status of the site, no longer an accessory. Finally, in 2021, collections.louvre.fr opens more than 480,000 records, reserves included, making visible what had never been.
 
-La fermeture de la « communauté Louvre » en 2011 rappelle que les plateformes participatives sont elles aussi soumises à l'enjeu de la pérennité.
+The closure of the "communauté Louvre" in 2011 is a reminder that participatory platforms are also subject to the issue of longevity.
 
-Le projet de refonte, baptisé Cim@ise, est documenté par Myriam Prot (service Internet du Louvre) dans une communication à ICHIM 2003. Il naît de la crise de croissance de 2000 : un partenaire, Andersen Consulting (devenu Accenture), propose un mécénat de compétence et mène une étude d'opportunité entre septembre 2000 et mai 2001. Le financement est conclu en 2002 par un mécénat tripartite : 4 millions d'euros en numéraire du Crédit Lyonnais sur cinq ans, un accompagnement de conseil d'Accenture et la plateforme logicielle de Blue Martini, avec sa maintenance. Le site, annoncé pour fin 2004, est lancé en juin 2005.
+The redesign project, called Cim@ise, is documented by Myriam Prot (Louvre internet department) in a paper at ICHIM 2003. It was born from the growth crisis of 2000: a partner, Andersen Consulting (later Accenture), offered skills-based sponsorship and carried out a feasibility study between September 2000 and May 2001. Funding was concluded in 2002 through a three-way sponsorship: 4 million euros in cash from Crédit Lyonnais over five years, consulting support from Accenture and the software platform of Blue Martini, with its maintenance. The site, announced for the end of 2004, was launched in June 2005.
 
-Notons le choix institutionnel : le musée confie la réalisation technique à des prestataires, mais garde la conception des services et la rédaction des contenus, de manière transversale entre tous ses métiers. Selon la même source, le nom de domaine louvre.fr est récupéré en 1995 auprès d'un étudiant d'école d'ingénieurs qui l'avait pris pour un site personnel, ce qui conduit le musée à créer son propre site.
+Note the institutional choice: the museum entrusts the technical realization to service providers, but keeps the design of services and the writing of content, across all its professions. According to the same source, the domain name louvre.fr was recovered in 1995 from an engineering school student who had taken it for a personal site, which led the museum to create its own site.
 
-| Année | Événement |
-| --- | --- |
-| 1994 | CD-ROM; le site indépendant Web-Louvre pousse le musée à réagir |
-| 1995 | Ouverture du site (juillet) |
-| 1996 | Louvre.fr et réservations en ligne |
-| 1999 | Cyberboutique |
-| 2000 | Près de 6 millions de visites en ligne, autant que de visiteurs réels; crise de croissance |
+| Année     | Événement                                                    |
+| --------- | ------------------------------------------------------------ |
+| 1994      | CD-ROM; le site indépendant Web-Louvre pousse le musée à réagir |
+| 1995      | Ouverture du site (juillet)                                  |
+| 1996      | Louvre.fr et réservations en ligne                           |
+| 1999      | Cyberboutique                                                |
+| 2000      | Près de 6 millions de visites en ligne, autant que de visiteurs réels; crise de croissance |
 | 2000-2002 | Projet Cim@ise : étude d'opportunité, puis mécénat tripartite (Crédit Lyonnais, Accenture, Blue Martini) |
-| 2005 | Nouveau site louvre.fr (juin) |
-| 2010 | Partenariat avec Orange, « communauté Louvre » (fermée en octobre 2011) |
-| 2021 | collections.louvre.fr (plus de 480 000 notices) et refonte *mobile-first* |
-| 2026 | Refonte des outils de gestion des collections en cours |
+| 2005      | Nouveau site louvre.fr (juin)                                |
+| 2010      | Partenariat avec Orange, « communauté Louvre » (fermée en octobre 2011) |
+| 2021      | collections.louvre.fr (plus de 480 000 notices) et refonte *mobile-first* |
+| 2026      | Refonte des outils de gestion des collections en cours       |
 
 ===vvvvvv===
 
@@ -749,9 +755,9 @@ Notons le choix institutionnel : le musée confie la réalisation technique à d
 
 /** Notes **/
 
-Voici le premier site du Musée des beaux-arts du Canada, tel que la Wayback Machine l'a conservé en décembre 1996. Cette année est, comme nous l'avons vu, un point de bascule au Canada : tous les musées nationaux et la plupart des musées provinciaux sont alors en ligne. La capture donne à voir ce qu'était une vitrine de musée en ligne à l'époque, que l'on peut comparer à l'exemple du Louvre.
+This is the first website of the National Gallery of Canada, as the Wayback Machine preserved it in December 1996. This year is, as we saw, a tipping point in Canada: all national museums and most provincial museums are then online. The capture shows what an online museum showcase was at the time, which can be compared with the Louvre example.
 
-Elle rappelle aussi que nous ne connaissons ces sites que parce qu'un acteur extérieur aux musées, l'Internet Archive, les a conservés. Le patrimoine numérique natif dépend souvent d'infrastructures qui ne relèvent pas des institutions concernées, ce qui renvoie à l'enjeu 1.
+It also reminds us that we know these sites only because an actor outside the museums, the Internet Archive, preserved them. Born-digital heritage often depends on infrastructures that do not belong to the institutions concerned, which refers back to issue 1.
 
 ===vvvvvv===
 
@@ -763,11 +769,11 @@ Digital Benin, Reconnecting Royal Art Treasures, 2022 https://digitalbenin.org
 
 /** Notes **/
 
-Digital Benin (2022) prend place dans un contexte historique précis. En 1897, une expédition punitive britannique pille le royaume du Bénin, aujourd'hui situé au Nigeria, et disperse les bronzes royaux dans des musées d'Europe et d'Amérique du Nord. C'est l'un des cas emblématiques des demandes de restitution actuelles.
+Digital Benin (2022) takes place in a specific historical context. In 1897, a British punitive expedition looted the Kingdom of Benin, located today in Nigeria, and dispersed the royal bronzes among museums in Europe and North America. It is one of the emblematic cases of current restitution claims.
 
-La plateforme réunit en ligne les objets dispersés dans plus de 130 institutions du monde entier, alors même qu'aucun de ces objets n'a été restitué. Faute de pouvoir rassembler les objets, on construit un lieu de rencontre documentaire. Chaque objet est documenté à partir des descriptions de toutes les institutions qui le détiennent, et des savoirs de spécialistes béninois et de la cour royale. Le catalogue intègre des noms, des inscriptions et des récits en langue edo.
+The platform brings together online the objects scattered across more than 130 institutions worldwide, even though none of these objects has been restituted. Unable to gather the objects, a documentary meeting place is built. Each object is documented from the descriptions of all the institutions that hold it, and from the knowledge of Beninese specialists and the royal court. The catalogue integrates names, inscriptions and narratives in the Edo language.
 
-Ce cas prolonge ce que nous avons vu avec le RRN à l'enjeu 3 : un objet documenté n'est pas un objet restitué, mais la description peut être partagée autrement.
+This case extends what we saw with the RRN in issue 3: a documented object is not a restituted object, but the description can be shared differently.
 
 ===vvvvvv===
 
@@ -778,11 +784,11 @@ Agent conversationnel du MNBAQ
 
 /** Notes **/
 
-Le Musée national des beaux-arts du Québec a déployé un agent conversationnel conçu par la jeune entreprise française Ask Mona, dans le cadre de son Incubateur d'innovations muséales. Après une phase pilote à l'été 2023 sur une dizaine d'œuvres, le dispositif en couvre aujourd'hui près de cinquante, avec une option vocale. Le visiteur peut interroger l'agent sur une œuvre ou lui confier ses émotions.
+The Musée national des beaux-arts du Québec deployed a conversational agent designed by the French start-up Ask Mona, as part of its Incubateur d'innovations muséales. After a pilot phase in summer 2023 on about ten works, the system now covers nearly fifty, with a voice option. Visitors can question the agent about a work or confide their emotions to it.
 
-Le principe annoncé est que les réponses reposent sur des contenus produits par le musée, et non sur le web ouvert. Les avantages avancés sont l'inclusion (poser des questions à son rythme, sans gêne), la personnalisation (contenus faciles à lire ou adaptés aux enfants) et la disponibilité sans présence de personnel.
+The announced principle is that the answers rely on content produced by the museum, and not on the open web. The advantages put forward are inclusion (asking questions at one's own pace, without embarrassment), personalization (content that is easy to read or adapted for children) and availability without staff presence.
 
-Le fournisseur affirme que le temps passé devant une œuvre passerait de quelques secondes à plusieurs minutes. C'est une affirmation commerciale, à lire avec prudence en l'absence d'évaluation indépendante.
+The provider claims that the time spent in front of a work would go from a few seconds to several minutes. This is a commercial claim, to be read with caution in the absence of independent evaluation.
 
 ===vvvvvv===
 
@@ -797,13 +803,14 @@ Le fournisseur affirme que le temps passé devant une œuvre passerait de quelqu
   </div>
 </div>
 
+
 Gallery One (2012-2013), Open Access (2019)
 
 /** Notes **/
 
-Le Cleveland Museum of Art illustre un passage de la plateforme aux galeries, puis aux données. Gallery One est un espace interactif ouvert aux membres en décembre 2012 et au public le 21 janvier 2013, avec le Collection Wall, un mur tactile d'une douzaine de mètres qui affiche des milliers d'œuvres de la collection, et l'application ArtLens. Le programme Open Access est lancé le 23 janvier 2019 : environ 30 000 images d'œuvres du domaine public sont versées en CC0, avec une API, et des métadonnées sont publiées pour plus de 61 000 œuvres. Le musée passe ainsi de l'interprétation dans les salles à la publication de ses données.
+The Cleveland Museum of Art illustrates a shift from the platform to the galleries, then to data. Gallery One is an interactive space opened to members in December 2012 and to the public on January 21, 2013, with the Collection Wall, a touch wall about twelve metres long displaying thousands of works from the collection, and the ArtLens application. The Open Access program was launched on January 23, 2019: about 30,000 images of public domain works were released under CC0, with an API, and metadata was published for more than 61,000 works. The museum thus moves from interpretation in the galleries to the publication of its data.
 
-Pour la date de Gallery One, retenir 2012-2013 : 2012 pour l'ouverture aux membres, 2013 pour l'ouverture au public.
+For the date of Gallery One, remember 2012-2013: 2012 for the opening to members, 2013 for the opening to the public.
 
 ===vvvvvv===
 
@@ -815,17 +822,18 @@ Pour la date de Gallery One, retenir 2012-2013 : 2012 pour l'ouverture aux membr
   <img src="../img/image18.jpeg" style="height: 30vh; width: auto;">
   </div>
 </div>
+
 Galerie One  Cleveland Museum of Art Projet dirigé par Jane Alexander
 
 /** Notes **/
 
-Gallery One est un espace de médiation numérique installé près de l'entrée principale du musée, conçu avec l'agence Local Projects. Il réunit plusieurs dispositifs : le Collection Wall, un mur tactile qui affiche plusieurs milliers d'œuvres de la collection; Studio Play, un espace pour les enfants; une série d'écrans tactiles (les « lenses »); et ArtLens, l'application qui relie la galerie aux salles du musée. Un des dispositifs, « Make a Face », utilise la reconnaissance faciale pour associer l'expression du visiteur à l'une des 189 œuvres de la collection.
+Gallery One is a digital mediation space installed near the museum's main entrance, designed with the agency Local Projects. It brings together several devices: the Collection Wall, a touch wall that displays several thousand works from the collection; Studio Play, a space for children; a series of touch screens (the "lenses"); and ArtLens, the application that connects the gallery to the museum's rooms. One of the devices, "Make a Face", uses facial recognition to match the visitor's expression with one of 189 works in the collection.
 
-Le projet est dirigé par Jane Alexander, directrice de l'information numérique du musée, avec Caroline Goeser pour l'éducation et l'interprétation. Il vise à rendre l'art plus accessible à des visiteurs qui ne se sentent pas à l'aise dans une galerie traditionnelle. Le musée l'a aussi présenté comme un banc d'essai de sa stratégie numérique.
+The project is led by Jane Alexander, the museum's chief information officer, with Caroline Goeser for education and interpretation. It aims to make art more accessible to visitors who do not feel comfortable in a traditional gallery. The museum also presented it as a testbed for its digital strategy.
 
-Dans la diapositive, je remplacerais « réalité augmentée » par une description plus exacte : écrans tactiles, mur de collection, reconnaissance faciale et application mobile. Je n'ai pas vérifié l'affirmation sur l'augmentation de la fréquentation. Il faudrait la sourcer ou la retirer.
+On the slide, I would replace "augmented reality" with a more accurate description: touch screens, collection wall, facial recognition and mobile application. I have not verified the claim about increased attendance. It should be sourced or removed.
 
-Pour aller plus loin : l'article « Transforming the Art Museum Experience: Gallery One » (Museums and the Web 2013), cité ci-dessous, et la vidéo.
+To go further: the article "Transforming the Art Museum Experience: Gallery One" (Museums and the Web 2013), cited below, and the video.
 
 [https://youtu.be/wwVj0beF0g4](https://youtu.be/wwVj0beF0g4)
 
@@ -837,7 +845,7 @@ Transforming the Art Museum Experience: Gallery One, [http://mw2013.museumsandth
 
 /** Notes **/
 
-Série d'images de Gallery One et d'ArtLens : je les laisse défiler en commentant brièvement le Collection Wall, Studio Play, les écrans tactiles et l'application. [À ajuster selon ce que montrent les images.]
+Series of images of Gallery One and ArtLens: I let them scroll by while briefly commenting on the Collection Wall, Studio Play, the touch screens and the application. [To adjust according to what the images show.]
 
 ===vvvvvv===
 
@@ -866,13 +874,14 @@ Série d'images de Gallery One et d'ArtLens : je les laisse défiler en commenta
   </div>
 </div>
 
+
 ===vvvvvv===
 
 ![img](../img/image27.png) Application Programming Interface (API) Cooper Hewitt, Smithsonian Design Museum Projet dirigé par Sebastian Chan
 
 /** Notes **/
 
-[Voir la note de la diapositive « Cooper Hewitt » plus bas. L'image27 apparaît deux fois : ces diapositives sont à fusionner ou à réordonner.]
+[See the note on the "Cooper Hewitt" slide below. image27 appears twice: these slides should be merged or reordered.]
 
 ===vvvvvv===
 
@@ -885,6 +894,7 @@ Série d'images de Gallery One et d'ArtLens : je les laisse défiler en commenta
   </div>
 </div>
 
+
 ===vvvvvv===
 
 ## Cooper Hewitt 
@@ -893,11 +903,11 @@ Série d'images de Gallery One et d'ArtLens : je les laisse défiler en commenta
 
 /** Notes **/
 
-Le Cooper Hewitt, Smithsonian Design Museum offre un exemple de musée qui traite sa collection comme une infrastructure. Sebastian Chan y dirige le numérique et les médias émergents, et l'équipe de Cooper Hewitt Labs, créée en 2012, documente son travail publiquement. Dès 2012, le musée ouvre en version alpha une API de ses collections. Les métadonnées sont aujourd'hui publiées en CC0, avec un dépôt de code sur GitHub. D'autres peuvent ainsi construire des usages que l'institution n'avait pas prévus.
+The Cooper Hewitt, Smithsonian Design Museum offers an example of a museum that treats its collection as infrastructure. Sebastian Chan leads digital and emerging media there, and the Cooper Hewitt Labs team, created in 2012, documents its work publicly. As early as 2012, the museum opened an alpha version of an API to its collections. The metadata is now published under CC0, with a code repository on GitHub. Others can thus build uses that the institution had not foreseen.
 
-Le musée rouvre en décembre 2014 après sa rénovation, avec un stylet connecté qui permet de collectionner des œuvres pendant la visite. L'API alimente aussi des dispositifs dans les salles, comme l'Immersion Room, qui projette des papiers peints d'archive sur les murs. En 2016, le musée annonce avoir numérisé l'ensemble de sa collection en dix-huit mois.
+The museum reopened in December 2014 after its renovation, with a connected stylus that allows visitors to collect works during the visit. The API also feeds devices in the galleries, such as the Immersion Room, which projects archival wallpapers onto the walls. In 2016, the museum announced it had digitized its entire collection in eighteen months.
 
-À mettre en regard de Cleveland : ici, l'ouverture des données est pensée comme un service pour les développeurs, et pas seulement pour le public.
+To be set against Cleveland: here, data openness is conceived as a service for developers, and not only for the public.
 
 
 
@@ -910,21 +920,22 @@ https://ai.harvardartmuseums.org/about
 
 /** Notes **/
 
-Les Harvard Art Museums offrent deux exemples du rapport entre musée et apprentissage automatique.
+The Harvard Art Museums offer two examples of the relationship between museum and machine learning.
 
-L'étiquetage automatique des images, mené par Jeff Steward, directeur de l'infrastructure numérique et des technologies émergentes. Depuis plus de dix ans, selon le musée, les images sont soumises à plusieurs services commerciaux de vision par ordinateur (Microsoft, Google Vision, Clarifai, Imagga, puis d'autres, dont des modèles de langage). Les annotations produites sont publiées dans l'API et sur un site dédié, l'AI Explorer, à côté des descriptions rédigées par les historiens de l'art. Selon le résumé d'une communication de Steward à MCN 2026, plus de 500 000 images ont été traitées et plus de 120 millions d'annotations produites. Le principe annoncé est de laisser la machine regarder la collection comme si elle entrait dans un musée pour la première fois, sans formation en histoire de l'art, ce qui la rend plus accessible aux non-spécialistes. Les services divergent d'ailleurs fortement entre eux, et le musée fait de ces divergences un objet d'étude.
+First, the automatic tagging of images, led by Jeff Steward, director of digital infrastructure and emerging technologies. For more than ten years, according to the museum, images have been submitted to several commercial computer vision services (Microsoft, Google Vision, Clarifai, Imagga, then others, including language models). The annotations produced are published in the API and on a dedicated site, the AI Explorer, alongside the descriptions written by art historians. According to the abstract of a paper by Steward at MCN 2026, more than 500,000 images have been processed and more than 120 million annotations produced. The announced principle is to let the machine look at the collection as if it were entering a museum for the first time, without training in art history, which makes it more accessible to non-specialists. The services, moreover, diverge strongly from one another, and the museum makes these divergences an object of study.
 
-les annotations de la machine ne remplacent pas les descriptions humaines, elles sont publiées à côté d'elles, avec leur origine. La question demeure : qui valide, et selon quel vocabulaire ?
+The machine's annotations do not replace human descriptions; they are published alongside them, with their origin. The question remains: who validates, and according to what vocabulary?
 
-Curatorial A(i)gents, une exposition du metaLAB (Harvard) présentée dans la Lightbox Gallery du musée du 1er mars au 15 mai 2022. Elle réunit une dizaine d'expériences d'artistes, de designers et de chercheurs, qui utilisent les données du musée, accessibles par une API ouverte, pour explorer l'apprentissage automatique de manière tantôt ludique, tantôt analytique, tantôt critique. Le texte de présentation rappelle que le musée est une machine qui rend des objets interopérables, mais aussi un moteur de biais, de pouvoir et d'invisibilité.
+Second, Curatorial A(i)gents, an exhibition by metaLAB (Harvard) presented in the museum's Lightbox Gallery from March 1 to May 15, 2022. It brings together about ten experiments by artists, designers and researchers, who use the museum's data, accessible through an open API, to explore machine learning in ways that are by turns playful, analytical and critical. The presentation text recalls that the museum is a machine that makes objects interoperable, but also an engine of bias, power and invisibility.
 
-Référence : Schnapp, Steward et metaLAB, « Computer Vision and Cultural Heritage: A Case Study », *Information Design Journal*, décembre 2022.
+Reference: Schnapp, Steward and metaLAB, "Computer Vision and Cultural Heritage: A Case Study", *Information Design Journal*, December 2022.
 
 ===vvvvvv===
 
 ### +
 
 ===vvvvvv===
+
 #### Mona
 
 ![Une image contenant texte, capture d’écran, logiciel, Système d’exploitation Description générée automatiquement](../img/maisonmona.png) 
@@ -932,6 +943,7 @@ Référence : Schnapp, Steward et metaLAB, « Computer Vision and Cultural Herit
 /** Notes **/
 
 ===vvvvvv===
+
 #### Display
 
 ![alt text](./img/displayInterface.png)
@@ -942,9 +954,10 @@ https://colab.research.google.com/drive/18lpZeQSCxyDpjQwI2IRV8ym_sVPrf4jR#scroll
 
 /** Notes **/
 
-Display est l'ontologie que nous avons développé à l'Ouvroir pour décrire les accrochages d'expositions.
+Display is the ontology we developed at the Ouvroir to describe exhibition hangings (*accrochages*).
 
 ===vvvvvv===
+
 #### Distant Viewing Lab
 
 ![alt text](../img/imageDistant.png)
@@ -961,22 +974,22 @@ Display est l'ontologie que nous avons développé à l'Ouvroir pour décrire le
 
 /** Notes **/
 
-Le chantier de Notre-Dame de Paris, après l'incendie de 2019, est un cas particulièrement instructif. Ce qui nous intéresse ici n'est pas la numérisation spectaculaire de la cathédrale, mais un aspect moins visible : une infrastructure documentaire complète, pensée dès le départ pour la réutilisation des données scientifiques et de restauration.
+The Notre-Dame de Paris worksite, after the 2019 fire, is a particularly instructive case. What interests us here is not the spectacular digitization of the cathedral, but a less visible aspect: a complete documentary infrastructure, designed from the outset for the reuse of scientific and restoration data.
 
-L'écosystème numérique n-dame a été construit par le groupe de travail Données numériques du Chantier scientifique Notre-Dame de Paris, réunissant le CNRS et le ministère de la Culture. Coordonné par Livio De Luca au laboratoire MAP (Modèles et simulations pour l'Architecture et le Patrimoine), il rassemble 12 unités de recherche, s'appuie sur 2 consortiums de la TGIR Huma-Num et coopère avec 2 laboratoires internationaux.
+The n-dame digital ecosystem was built by the Digital Data working group of the Chantier scientifique Notre-Dame de Paris, bringing together the CNRS and the Ministry of Culture. Coordinated by Livio De Luca at the MAP laboratory (Modèles et simulations pour l'Architecture et le Patrimoine), it brings together 12 research units, relies on 2 consortia of the TGIR Huma-Num and cooperates with 2 international laboratories.
 
-Son ambition résume plusieurs points de la séance : intégrer progressivement les données, les informations et les connaissances provenant des acteurs de la recherche scientifique (historiens, archéologues, architectes, ingénieurs, physiciens, chimistes) et des acteurs de la restauration (maîtrise d'ouvrage, maîtrise d'œuvre, conservateurs, restaurateurs). Il s'agit de faire dialoguer des communautés épistémiques qui n'avaient jamais travaillé ensemble à cette échelle.
+Its ambition sums up several points of the session: to progressively integrate data, information and knowledge from scientific research actors (historians, archaeologists, architects, engineers, physicists, chemists) and restoration actors (project owners, project managers, conservators, restorers). The aim is to make epistemic communities that had never worked together at this scale talk to one another.
 
-La chaîne technique illustre nos six enjeux :
+The technical chain illustrates our six issues:
 
-- Le dépôt se fait par Esmeralda, une interface web qui permet de déposer les données sur le serveur Huma-Num Box et de structurer les métadonnées selon leur nature : documents, photos, modèles 3D. On retrouve l'enjeu 4 : la structure de métadonnées est un choix de modélisation, ici adapté à chaque type de production.
-- La base de données est ArcheoGRID, un outil collaboratif développé par Archeovision pour partager, exposer et enrichir les données selon les principes FAIR (Findable, Accessible, Interoperable, Reusable). L'interopérabilité de l'enjeu 5 y est un cahier des charges explicite.
-- L'indexation passe par Opentheso, développé à la Maison de l'Orient et de la Méditerranée. Les données sont indexées avec les termes de thésauri définis par les groupes de travail, donc par les disciplines elles-mêmes plutôt que par un schéma imposé d'en haut. Chaque concept reçoit un identifiant pérenne, indispensable pour relier les composantes de l'écosystème.
-- Pour la 3D, trois outils : une application de manipulation des claveaux développée par le Visual Computing Lab (ISTI-CNR) avec 3DHOP, pour la visualisation, la mesure et l'annotation collaborative; la plateforme Aïoli, du laboratoire MAP, qui permet de dessiner des zones d'intérêt sur des images 2D reprojetées sur la représentation 3D, avec des descripteurs libres ou issus des vocabulaires contrôlés d'Opentheso; et le nd-Viewer 3D, qui centralise et spatialise dans un référentiel commun les données de la cathédrale produites avant et après l'incendie. Chaque élément reste lié à ses métadonnées, donc aux termes de vocabulaire qui le documentent, ce qui garantit son exploitation et sa traçabilité.
+- Deposit is done through Esmeralda, a web interface that makes it possible to deposit data on the Huma-Num Box server and to structure metadata according to their nature: documents, photos, 3D models. We find issue 4 here: the metadata structure is a modelling choice, here adapted to each type of production.
+- The database is ArcheoGRID, a collaborative tool developed by Archeovision to share, expose and enrich data according to the FAIR principles (Findable, Accessible, Interoperable, Reusable). The interoperability of issue 5 is an explicit requirement there.
+- Indexing goes through Opentheso, developed at the Maison de l'Orient et de la Méditerranée. The data is indexed with terms from thesauri defined by the working groups, that is, by the disciplines themselves rather than by a schema imposed from above. Each concept receives a persistent identifier, indispensable for linking the components of the ecosystem.
+- For 3D, three tools: an application for manipulating voussoirs (*claveaux*) developed by the Visual Computing Lab (ISTI-CNR) with 3DHOP, for visualization, measurement and collaborative annotation; the Aïoli platform, from the MAP laboratory, which makes it possible to draw areas of interest on 2D images reprojected onto the 3D representation, with free descriptors or descriptors drawn from Opentheso's controlled vocabularies; and the nd-Viewer 3D, which centralizes and spatializes, in a common reference frame, the data on the cathedral produced before and after the fire. Each element remains linked to its metadata, hence to the vocabulary terms that document it, which guarantees its exploitation and traceability.
 
-La leçon à retenir : la restauration devient elle-même un événement patrimonial documenté, avec un niveau de détail et de traçabilité sans précédent. Le chantier est une production de connaissances, et l'écosystème numérique en constitue la mémoire. La corrélation de ces données, selon le groupe de travail, fera émerger de nouvelles connaissances sur l'édifice. C'est la thèse de la séance : le numérique ne copie pas Notre-Dame, il produit un objet de connaissance nouveau.
+The lesson to remember: restoration itself becomes a documented heritage event, with an unprecedented level of detail and traceability. The worksite is a production of knowledge, and the digital ecosystem constitutes its memory. The correlation of this data, according to the working group, will bring out new knowledge about the building. This is the thesis of the session: the digital does not copy Notre-Dame, it produces a new object of knowledge.
 
-Le cas pose aussi une question très concrète : comment faire dialoguer des métiers qui n'emploient pas les mêmes mots ? Le tailleur de pierre, l'ingénieur de structure et l'historien du bâtiment ne décrivent pas la même pierre de la même manière. La réponse de n-dame est autant institutionnelle que technique : thésauri négociés par groupes disciplinaires, identifiants pérennes partagés, référentiel spatial commun. C'est l'enjeu 5 en situation réelle, sous contrainte de temps et avec des enjeux de mémoire collective exceptionnels.
+The case also raises a very concrete question: how can professions that do not use the same words be made to talk to one another? The stonecutter, the structural engineer and the building historian do not describe the same stone in the same way. The n-dame answer is as much institutional as technical: thesauri negotiated by disciplinary groups, shared persistent identifiers, a common spatial reference frame. This is issue 5 in real situations, under time constraints and with exceptional stakes of collective memory.
 
 ===vvvvvv===
 
@@ -994,19 +1007,19 @@ Huna Heritage Digital Archives http://archives.hunaheritage.org/
 
 /** Notes **/
 
-Je termine avec des archives numériques communautaires, qui reprennent la question posée au début de la séance : qui garde la main sur la description ? Ces projets ne répondent pas tous de la même manière, et la différence est instructive.
+I end with community digital archives, which take up the question asked at the start of the session: who keeps control of the description? These projects do not all answer in the same way, and the difference is instructive.
 
-Les Chugachmiut (Alaska) tiennent une bibliothèque et des archives qui appartiennent aux communautés tribales de la région. L'organisme est un consortium sans but lucratif, dirigé par un conseil composé d'un représentant de chacune des sept communautés. Chaque notice invite les visiteurs à partager un savoir complémentaire.
+The Chugachmiut (Alaska) run a library and archives that belong to the tribal communities of the region. The organization is a non-profit consortium, led by a board made up of one representative from each of the seven communities. Each record invites visitors to share complementary knowledge.
 
-La Huna Heritage Foundation (Hoonah, Alaska) gère des archives numériques lancées en janvier 2018 sur Mukurtu, un système libre de gestion de contenu pensé pour les communautés autochtones, qui intègre les étiquettes de savoirs traditionnels (TK Labels) vues plus tôt. L'archive a reçu en 2019 un prix de l'Association of Tribal Archives, Libraries, and Museums.
+The Huna Heritage Foundation (Hoonah, Alaska) manages digital archives launched in January 2018 on Mukurtu, a free content management system designed for Indigenous communities, which integrates the Traditional Knowledge labels (TK Labels) seen earlier. In 2019, the archive received an award from the Association of Tribal Archives, Libraries, and Museums.
 
-Le Genoa Indian School Digital Reconciliation Project relève d'un autre modèle. Il est porté par l'Université du Nebraska à Lincoln, avec un conseil consultatif de leaders autochtones et des descendants. Il numérise des dossiers fédéraux sur un pensionnat autochtone (1884-1934) pour les rendre accessibles aux familles et aux nations concernées. L'initiative est universitaire, et la communauté conseille.
+The Genoa Indian School Digital Reconciliation Project follows another model. It is led by the University of Nebraska-Lincoln, with an advisory board of Indigenous leaders and descendants. It digitizes federal records on an Indigenous boarding school (1884-1934) to make them accessible to the families and nations concerned. The initiative is academic, and the community advises.
 
-Comparer ces trois cas permet de poser la question : gouvernance communautaire, collaboration, ou projet institutionnel avec consultation ? Cela rejoint la question de discussion de la section sur les patrimoines autochtones.
+Comparing these three cases lets us ask the question: community governance, collaboration, or institutional project with consultation? This echoes the discussion question in the section on Indigenous heritage.
 
-La dernière diapositive présente Palestine Open Maps, lancé en 2018 par le collectif Visualizing Palestine. La plateforme rend consultables et téléchargeables, en arabe et en anglais, des cartes de la période du Mandat britannique, géoréférencées et placées en libre accès, avec les noms arabes des villages et les limites des parcelles. C'est un cas de contre-cartographie : des archives produites par une puissance coloniale sont réutilisées, hors de l'institution, pour documenter l'état du territoire avant 1948. L'un des participants au projet a lui-même relevé l'ironie d'utiliser les cartes de l'ancien colonisateur. Le cas se prête à la discussion sur les archives coloniales et leur réutilisation par des communautés.
+The last slide presents Palestine Open Maps, launched in 2018 by the collective Visualizing Palestine. The platform makes searchable and downloadable, in Arabic and English, maps from the British Mandate period, georeferenced and openly accessible, with the Arabic names of villages and parcel boundaries. It is a case of counter-mapping: archives produced by a colonial power are reused, outside the institution, to document the state of the territory before 1948. One of the project's participants himself noted the irony of using the former colonizer's maps. The case lends itself to discussion on colonial archives and their reuse by communities.
 
-[À confirmer : que la capture « palestine.png » correspond bien à Palestine Open Maps.]
+[To confirm: that the capture "palestine.png" does correspond to Palestine Open Maps.]
 
 ===vvvvvv===
 
@@ -1015,11 +1028,13 @@ La dernière diapositive présente Palestine Open Maps, lancé en 2018 par le co
 **Open GLAM+** : mouvement international plaidant pour l'ouverture des données culturelles
 
 **Principes** :
+
 - Les données culturelles publiques sont un **bien commun**
 - Leur diffusion relève de l'**intérêt général**
 - L'ouverture favorise l'innovation, la recherche, la participation citoyenne
 
 **Chronologie récente** :
+
 - 2010-2011 : Bibliothèques nationales (Allemagne, UK, Suède) publient en CC0
 - 2012 : Europeana adopte CC0, Rijksmuseum libère 125 000 œuvres
 - 2013-2015 : Getty, British Library, National Gallery Washington
@@ -1029,11 +1044,11 @@ Plusieurs musées publient leurs données sur **GitHub** (Cooper Hewitt, MoMA, T
 
 /** Notes **/
 
-Pour terminer les exemples, je situe ces projets dans deux mouvements internationaux.
+To close the examples, I situate these projects within two international movements.
 
-Open GLAM naît autour de 2010, lorsque l'Open Knowledge Foundation reçoit un financement de la Commission européenne dans le cadre de DM2E (Digitised Manuscripts to Europeana). Creative Commons et la Fondation Wikimedia participent dès le début à la discussion. L'initiative est relancée en 2018 sous l'égide de Creative Commons, autour d'une déclaration sur l'accès ouvert au patrimoine culturel. Son principe est que les données culturelles publiques sont un bien commun. La chronologie de la diapositive en donne les jalons, de la CC0 adoptée par des bibliothèques nationales à l'ouverture d'Europeana et du Rijksmuseum. Plusieurs musées publient aussi leurs données sur GitHub, comme le Cooper Hewitt, que nous avons vu.
+Open GLAM was born around 2010, when the Open Knowledge Foundation received funding from the European Commission as part of DM2E (Digitised Manuscripts to Europeana). Creative Commons and the Wikimedia Foundation took part in the discussion from the start. The initiative was relaunched in 2018 under the aegis of Creative Commons, around a declaration on open access to cultural heritage. Its principle is that public cultural data is a common good. The slide's timeline gives the milestones, from CC0 adopted by national libraries to the opening of Europeana and the Rijksmuseum. Several museums also publish their data on GitHub, like the Cooper Hewitt, which we saw.
 
-AI4LAM (Artificial Intelligence for Libraries, Archives and Museums) est une communauté internationale née en 2018 d'une collaboration entre la Bibliothèque nationale de Norvège et les bibliothèques de l'Université Stanford, sur le modèle de la coordination qu'a permise IIIF. Elle organise chaque année la conférence Fantastic Futures, dont la première édition a eu lieu à Oslo en 2018, et s'est constituée en organisation formelle en décembre 2025, à Londres. Elle défend un développement responsable, transparent et centré sur les usagers de l'IA dans les institutions patrimoniales. C'est le prolongement naturel de l'enjeu 6.
+AI4LAM (Artificial Intelligence for Libraries, Archives and Museums) is an international community born in 2018 from a collaboration between the National Library of Norway and the Stanford University libraries, on the model of the coordination that IIIF made possible. It organizes the Fantastic Futures conference each year, the first edition of which took place in Oslo in 2018, and became a formal organization in December 2025, in London. It advocates a responsible, transparent and user-centred development of AI in heritage institutions. It is the natural extension of issue 6.
 
 
 
@@ -1045,6 +1060,6 @@ AI4LAM (Artificial Intelligence for Libraries, Archives and Museums) est une com
 
 /** Notes **/
 
-Diapositive de réserve, à utiliser en discussion si la question des grands systèmes d'information se pose.
+Backup slide, to be used in discussion if the question of large information systems comes up.
 
-Le projet Time Machine vise à construire un système d'information numérique collectif qui cartographie l'évolution économique, sociale, culturelle et géographique de l'Europe. La numérisation n'en est que la première étape, suivie d'une chaîne d'extraction et de modélisation.
+The Time Machine project aims to build a collective digital information system that maps the economic, social, cultural and geographical evolution of Europe. Digitization is only the first step, followed by a chain of extraction and modelling.
