@@ -78,6 +78,11 @@ La syntaxe MD fonctionne aussi dans les speaker notes.
 </figure>
 ```
 
+Centrer l'image : 
+```
+style="display: block; margin: 0 auto; height: 300px;
+```
+
 ### Diapositive en deux colonnes
 
 ```html

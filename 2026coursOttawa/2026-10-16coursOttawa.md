@@ -23,7 +23,6 @@
   margin-top: 1em;  
   }
 
-
 .reveal .logos {
   margin-top: 2em;
 }
@@ -56,9 +55,10 @@ Outline
 
 /** Notes **/
 
-The digital humanities sit at the crossroads of the humanities and computer science. They use digital methods and tools to study our corpora, but they also question these technologies themselves.
+The digital humanities sit at the crossroads of the humanities and computer science. They use digital methods and tools for their research, but they also question these technologies themselves.
 
-This second dimension is essential. It is not only a matter of equipping ourselves with software, otherwise today it would include everyone, since I know few people who make no use of digital tools in their research. The digital humanities are a field that takes a critical look at its own instruments. If you integrate these reflections into your work, you are, in effect, part of this field. The digital humanities are a community of practice rather than a specialty. In this community, we work alongside historians, literary scholars and anthropologists, but also computer scientists and engineers. You do not specifically need to know how to code, but you should at least understand and learn how the technologies you use work.
+This second dimension is essential. It is not only a matter of equipping ourselves with software, 
+otherwise today it would include everyone, since I know few people who make no use of digital tools in their research. The digital humanities are a field that takes a critical look at its own instruments. If you integrate these reflections into your work, you are, in effect, part of this field. The digital humanities are a community of practice rather than a specialty. In this community, we work alongside historians, literary scholars and anthropologists, but also computer scientists and engineers. You do not specifically need to know how to code, but you should at least understand and learn how the technologies you use work.
 
 ===vvvvvv===
 
@@ -232,7 +232,7 @@ data-background-iframe="https://ich.unesco.org/dive/constellation/?language=en" 
 
 ### Patrimoine documentaire et archivistique
 
-![Une image contenant texte, Appareils électroniques, capture d'écran, Site web Description générée automatiquement](../img/image65.png) Vincent van Gogh, The Letters, 2009 http://www.vangoghletters.org
+![Une image contenant texte, Appareils électroniques, capture d'écran, Site web Description générée automatiquement](../img/image64.png) Vincent van Gogh, The Letters, 2009 http://www.vangoghletters.org
 
 /** Notes **/
 
@@ -272,7 +272,7 @@ Srinivasan, Becvar, Boast et Enote. 2010. « Diverse Knowledges and Contact Zone
 
 Coalition for Canadian Digital Heritage Principles (CCDH). 2024.
 
-TK Labels
+TK Labels : https://localcontexts.org/labels/traditional-knowledge-labels/
 
 The Great Lakes Research Alliance for the Study of Aboriginal Arts & Cultures (GRASAC) https://grasac.artsci.utoronto.ca/
 
@@ -465,73 +465,6 @@ Four ideas to take away from this first part.
 
 Opening a collection is not enough: it must also be described, linked and maintained. Every project makes modelling choices, and these choices determine what we will be able to find in it. AI shifts questions of responsibility onto description: who validates, who corrects, who answers? Finally, relations between institutions and research teams are part of the infrastructure, as the case of Venice showed.
 
-===vvvvvv===    
-
-## Pour aller plus loin
-
-Cameron, Fiona, et Sarah Kenderdine, dir. 2010. Theorizing Digital Cultural Heritage : A Critical Discourse. Cambridge, Mass. : MIT Press.
-
-Srinivasan, Ramesh, Katherine M. Becvar, Robin Boast et Jim Enote. 2010. « Diverse Knowledges and Contact Zones within the Digital Museum ». Science, Technology, & Human Values 35, no 5 : 735-68. https://doi.org/10.1177/0162243910371920.
-
-Belteki, Daniel, Arran J. Rees et Anna-Maria Sichani. 2025. « Datafication and cultural heritage collections data infrastructures ». Journal of Open Humanities Data. https://doi.org/10.5334/johd.277.
-
-Doerr, Martin. 2009. « Ontologies for Cultural Heritage ». Dans Handbook on Ontologies. Springer. https://doi.org/10.1007/978-3-540-92673-3_21.
-
-Parry, Ross. 2007. Recoding the Museum : Digital Heritage and the Technologies of Change. London : Routledge. https://doi.org/10.4324/9780203347485.
-
-Guez, Emmanuel. 2019. « La conservation-restauration des arts numériques en résumé(s) ». Dans Architectures de mémoire, 68-81. Presses universitaires de Paris Nanterre. https://doi.org/10.4000/books.pupo.25852.
-
-Lee, Benjamin Charles Germain. « Compounded Mediation: A Data Archaeology of the Newspaper Navigator Dataset ». *Digital Humanities Quarterly*.
-
-Impett, Leonardo, et Fabian Offert. 2022. « There Is a Digital Art History ». *Visual Resources* 38 (2) : 186-209. https://doi.org/10.1080/01973762.2024.2362466.
-
-Wenz, Romain. 2013. « Linked Open Data for New Library Services: the Example of data.bnf.fr ». *JLIS.it* 4 (1) : 403. https://doi.org/10.4403/jlis.it-5509.
-
-Time Machine Organisation. « Venice Time Machine project: current state of affairs ». https://timemachine.eu/venice-time-machine-project-current-state-of-affairs
-
-Schnapp, Jeffrey, Jeff Steward et metaLAB. 2022. « Computer Vision and Cultural Heritage: A Case Study ». *Information Design Journal*, décembre.
-
-Prot, Myriam. 2003. « Naissance du projet Cim@ise de refonte du site Internet du Louvre ». ICHIM 03, Paris. https://www.archimuse.com/publishing/ichim03/119C.pdf
-
-/** Notes **/
-
-These are the references I relied on. The first two (Cameron and Kenderdine, Srinivasan and colleagues) are a good theoretical entry point. Belteki, Rees and Sichani and Doerr shed particular light on issues 4 and 5.
-
-===vvvvvv===
-
-<!-- .slide: class="text-small" -->
-
-## Où discuter, où publier
-
-| Communauté          | Rôle                                                         |
-| ------------------- | ------------------------------------------------------------ |
-| **ICOM, CIDOC**     | Comité international pour la documentation des musées        |
-| **CIDOC CRM SIG**   | Évolution de l'ontologie de référence du patrimoine          |
-| **Consortium IIIF** | Interopérabilité des images                                  |
-| **GLAM-Wiki**       | Collaboration entre institutions patrimoniales et projets Wikimedia |
-| **Huma-Num**        | Infrastructure française pour les sciences humaines et sociales |
-| **Time Machine**    | Réseau européen de numérisation et de modélisation           |
-| **ADHO, CSDH-SCHN** | Organisations des humanités numériques                       |
-
-/** Notes **/
-
-A community of practice is recognized by its places of discussion (lists, working groups, conferences) and its places of publication. Here are those that concern us most. If you wish to pursue one of these subjects, each is an entry point.
-
-===vvvvvv===
-
-## Laboratoires et groupes de recherche
-
-- DHVLab (2016)
-- Digital Art History Research Group, Courtauld Institute of Art (2016)
-- Digital art history, Max-Planck-Institut für Kunstgeschichte (2018)
-- Institute in Digital Art History, King's College Londres (2018)
-- LAB-A, UQAM (2018)
-- Ouvroir d'histoire de l'art et de muséologie numériques, Université de Montréal (2021)
-
-/** Notes **/
-
-These laboratories show that digital art history became institutionalized from the mid-2010s. In Montréal, the Ouvroir d'histoire de l'art et de muséologie numériques, founded in 2021, is part of this movement.
-
 ===>>>>>>===
 
 ## Exemples pratiques dans les GLAM+
@@ -541,7 +474,7 @@ These laboratories show that digital art history became institutionalized from t
 
 /** Notes **/
 
-Let us now see how these issues manifest concretely. The acronym GLAM stands for galleries, libraries, archives and museums, and the "+", introduced by Maison Mona, as your professor notes, signals that the scope extends to other memory institutions. I will go through libraries, archives and museums, then community projects and the Open GLAM movement. For each case, I invite you to spot which issue is at stake.
+Let us now see how these issues manifest concretely. The acronym GLAM stands for galleries, libraries, archives and museums, and the "+", introduced by Maison Mona, (your professor!), signals that the scope extends to other memory institutions. I will go through libraries, archives and museums, then community projects and the Open GLAM movement. For each case, I invite you to spot which issue is at stake.
 
 For an overview of tools and methods, see Tim Sherratt's GLAM Workbench:
 
@@ -557,7 +490,9 @@ https://glam-workbench.net/
 
 BAnQ numérique https://numerique.banq.qc.ca : la porte d'entrée du patrimoine documentaire québécois (2015)
 
-Données ouvertes : jeux de données BAnQ sur le portail Données Québec
+Données ouvertes : jeux de données BAnQ sur le portail Données Québec : https://www.banq.qc.ca/notre-institution/acces-information-vie-privee/donnees-ouvertes/
+
+![alt text](banq.png)
 
 /** Notes **/
 
@@ -569,7 +504,9 @@ Finally, under legal deposit, BAnQ collects the Quebec web. This is born-digital
 
 ===vvvvvv===
 
-Gutenberg, Gallica : deux modèles d'accès massif, deux modèles de description.
+![alt text](gallica.png)
+
+Gutenberg, Gallica : https://gallica.bnf.fr/accueil/fr/html/accueil-fr
 
 /** Notes **/
 
@@ -585,13 +522,11 @@ One privileges the readability and reuse of the text, the other fidelity to the 
 
 ## Newspaper Navigator (Library of Congress)
 
-![alt text](../img/newspapernavigator.png)
+![alt text](../img/newspapernavigator.png)![alt text]
 
 Benjamin Charles Germain Lee, Innovator in Residence 2020, LC Labs
 
 /** Notes **/
-
-[TO DO: provide the image ../img/newspapernavigator.png.]
 
 Newspaper Navigator is a project led in 2020 by Benjamin Charles Germain Lee, then "Innovator in Residence" at LC Labs, the Library of Congress's experimentation lab.
 
@@ -604,26 +539,6 @@ It is a fine example of crowdsourcing serving machine learning: the volunteers' 
 The critical point: Lee himself publishes a "data archaeology" (*Compounded Mediation*, DHQ) that shows how the printed page is transformed, decontextualized and biased at each step of the chain: digitization, cropping, recognition, classification. The researcher who designs the tool documents its limits with lucidity, which corresponds exactly to the stance evoked in issue 6.
 
 **Question**: when an AI model describes a collection, who is responsible for the errors and biases of the metadata produced?
-
-===vvvvvv===
-
-## data.bnf.fr (Bibliothèque nationale de France)
-
-![alt text](../img/databnf.png)
-
-En ligne depuis 2011
-
-/** Notes **/
-
-[TO DO: provide the image ../img/databnf.png.]
-
-- Principle: gather data from several systems (the general catalogue in MARC, archives and manuscripts in EAD, Gallica) and turn it into pages and structured data linked together.
-- Identifiers and authority files are the basis of the system.
-- The data is distributed in RDF under an open licence (Licence ouverte), with APIs and a SPARQL endpoint. The BnF organizes an annual hackathon.
-
-Link with the first part: this is a concrete example of modelling and interoperability (issue 5).
-
-**Question**: what do we gain and what do we lose when we move from the "record" to the "data"?
 
 ===vvvvvv===
 
@@ -706,10 +621,10 @@ These beginnings often happen without qualified staff, with frequent recourse to
 Note the interface choice that researchers call the *generous interface*: an interface that immediately exposes the richness of the collection and shows objects and their relations from the home page, instead of an empty search box. It does not ask users what they are looking for, it shows them what exists.
 
 ===vvvvvv===
+<!-- .slide: class="text-small" -->
 
 ### Le cas du musée du Louvre
 
-<!-- .slide: class="text-small" -->
 
 - **1994** CD-ROM du Louvre ; le site indépendant Web-Louvre, développé par un jeune polytechnicien, pousse le musée à réagir (problème de nom de domaine)
 - **1995** (juillet) ouverture du site [Le Louvre](http://web.archive.org/web/20000620205710/http://www.louvre.fr/)
@@ -877,26 +792,6 @@ Series of images of Gallery One and ArtLens: I let them scroll by while briefly 
 
 ===vvvvvv===
 
-![img](../img/image27.png) Application Programming Interface (API) Cooper Hewitt, Smithsonian Design Museum Projet dirigé par Sebastian Chan
-
-/** Notes **/
-
-[See the note on the "Cooper Hewitt" slide below. image27 appears twice: these slides should be merged or reordered.]
-
-===vvvvvv===
-
-<div style="display: flex">
-  <div class="flex-1">
-  <img src="../img/image28.png" style="height: 30vh; width: auto;">
-  </div>
-  <div class="flex-1">
-  <img src="../img/image29.jpeg" style="height: 30vh; width: auto;">
-  </div>
-</div>
-
-
-===vvvvvv===
-
 ## Cooper Hewitt 
 
 ![img](../img/image27.png) Application Programming Interface (API) Cooper Hewitt, Smithsonian Design Museum Projet dirigé par Sebastian Chan
@@ -909,7 +804,16 @@ The museum reopened in December 2014 after its renovation, with a connected styl
 
 To be set against Cleveland: here, data openness is conceived as a service for developers, and not only for the public.
 
+===vvvvvv===
 
+<div style="display: flex">
+  <div class="flex-1">
+  <img src="../img/image28.png" style="height: 30vh; width: auto;">
+  </div>
+  <div class="flex-1">
+  <img src="../img/image29.jpeg" style="height: 30vh; width: auto;">
+  </div>
+</div>
 
 ===vvvvvv===
 
@@ -987,7 +891,7 @@ The technical chain illustrates our six issues:
 - Indexing goes through Opentheso, developed at the Maison de l'Orient et de la Méditerranée. The data is indexed with terms from thesauri defined by the working groups, that is, by the disciplines themselves rather than by a schema imposed from above. Each concept receives a persistent identifier, indispensable for linking the components of the ecosystem.
 - For 3D, three tools: an application for manipulating voussoirs (*claveaux*) developed by the Visual Computing Lab (ISTI-CNR) with 3DHOP, for visualization, measurement and collaborative annotation; the Aïoli platform, from the MAP laboratory, which makes it possible to draw areas of interest on 2D images reprojected onto the 3D representation, with free descriptors or descriptors drawn from Opentheso's controlled vocabularies; and the nd-Viewer 3D, which centralizes and spatializes, in a common reference frame, the data on the cathedral produced before and after the fire. Each element remains linked to its metadata, hence to the vocabulary terms that document it, which guarantees its exploitation and traceability.
 
-The lesson to remember: restoration itself becomes a documented heritage event, with an unprecedented level of detail and traceability. The worksite is a production of knowledge, and the digital ecosystem constitutes its memory. The correlation of this data, according to the working group, will bring out new knowledge about the building. This is the thesis of the session: the digital does not copy Notre-Dame, it produces a new object of knowledge.
+Restoration itself becomes a documented heritage event, with an unprecedented level of detail and traceability. The worksite is a production of knowledge, and the digital ecosystem constitutes its memory. The correlation of this data, according to the working group, will bring out new knowledge about the building. This is the thesis of the session: the digital does not copy Notre-Dame, it produces a new object of knowledge.
 
 The case also raises a very concrete question: how can professions that do not use the same words be made to talk to one another? The stonecutter, the structural engineer and the building historian do not describe the same stone in the same way. The n-dame answer is as much institutional as technical: thesauri negotiated by disciplinary groups, shared persistent identifiers, a common spatial reference frame. This is issue 5 in real situations, under time constraints and with exceptional stakes of collective memory.
 
@@ -1004,6 +908,7 @@ Genoa Indian School Digital Reconciliation Project https://genoaindianschool.org
 Huna Heritage Digital Archives http://archives.hunaheritage.org/
 
 ![alt text](../img/palestine.png)
+Palestine Open Maps
 
 /** Notes **/
 
@@ -1018,8 +923,6 @@ The Genoa Indian School Digital Reconciliation Project follows another model. It
 Comparing these three cases lets us ask the question: community governance, collaboration, or institutional project with consultation? This echoes the discussion question in the section on Indigenous heritage.
 
 The last slide presents Palestine Open Maps, launched in 2018 by the collective Visualizing Palestine. The platform makes searchable and downloadable, in Arabic and English, maps from the British Mandate period, georeferenced and openly accessible, with the Arabic names of villages and parcel boundaries. It is a case of counter-mapping: archives produced by a colonial power are reused, outside the institution, to document the state of the territory before 1948. One of the project's participants himself noted the irony of using the former colonizer's maps. The case lends itself to discussion on colonial archives and their reuse by communities.
-
-[To confirm: that the capture "palestine.png" does correspond to Palestine Open Maps.]
 
 ===vvvvvv===
 
@@ -1048,18 +951,80 @@ To close the examples, I situate these projects within two international movemen
 
 Open GLAM was born around 2010, when the Open Knowledge Foundation received funding from the European Commission as part of DM2E (Digitised Manuscripts to Europeana). Creative Commons and the Wikimedia Foundation took part in the discussion from the start. The initiative was relaunched in 2018 under the aegis of Creative Commons, around a declaration on open access to cultural heritage. Its principle is that public cultural data is a common good. The slide's timeline gives the milestones, from CC0 adopted by national libraries to the opening of Europeana and the Rijksmuseum. Several museums also publish their data on GitHub, like the Cooper Hewitt, which we saw.
 
-AI4LAM (Artificial Intelligence for Libraries, Archives and Museums) is an international community born in 2018 from a collaboration between the National Library of Norway and the Stanford University libraries, on the model of the coordination that IIIF made possible. It organizes the Fantastic Futures conference each year, the first edition of which took place in Oslo in 2018, and became a formal organization in December 2025, in London. It advocates a responsible, transparent and user-centred development of AI in heritage institutions. It is the natural extension of issue 6.
+AI4LAM (Artificial Intelligence for Libraries, Archives and Museums) is an international community born in 2018 from a collaboration between the National Library of Norway and the Stanford University libraries, on the model of the coordination that IIIF made possible. It organizes the Fantastic Futures conference each year, the first edition of which took place in Oslo in 2018, and became a formal organization in December 2025, in London. It advocates a responsible, transparent and user-centred development of AI in heritage institutions. 
 
 
+===vvvvvv===    
 
-===>>>>>>===
+**Thank you for your attention !**
 
-## projet Time Machine
+zoe.renaudie@umontreal.ca
 
-![Une image contenant texte, capture d'écran, conception Description générée automatiquement](../img/image85.png) Time Machine Europe https://www.timemachine.eu/about-us/
+===vvvvvv===    
+
+<!-- .slide: class="text-small" -->
+## Pour aller plus loin
+
+Cameron, Fiona, et Sarah Kenderdine, dir. 2010. Theorizing Digital Cultural Heritage : A Critical Discourse. Cambridge, Mass. : MIT Press.
+
+Srinivasan, Ramesh, Katherine M. Becvar, Robin Boast et Jim Enote. 2010. « Diverse Knowledges and Contact Zones within the Digital Museum ». Science, Technology, & Human Values 35, no 5 : 735-68. https://doi.org/10.1177/0162243910371920.
+
+Belteki, Daniel, Arran J. Rees et Anna-Maria Sichani. 2025. « Datafication and cultural heritage collections data infrastructures ». Journal of Open Humanities Data. https://doi.org/10.5334/johd.277.
+
+Doerr, Martin. 2009. « Ontologies for Cultural Heritage ». Dans Handbook on Ontologies. Springer. https://doi.org/10.1007/978-3-540-92673-3_21.
+
+Parry, Ross. 2007. Recoding the Museum : Digital Heritage and the Technologies of Change. London : Routledge. https://doi.org/10.4324/9780203347485.
+
+Guez, Emmanuel. 2019. « La conservation-restauration des arts numériques en résumé(s) ». Dans Architectures de mémoire, 68-81. Presses universitaires de Paris Nanterre. https://doi.org/10.4000/books.pupo.25852.
+
+Lee, Benjamin Charles Germain. « Compounded Mediation: A Data Archaeology of the Newspaper Navigator Dataset ». *Digital Humanities Quarterly*.
+
+Impett, Leonardo, et Fabian Offert. 2022. « There Is a Digital Art History ». *Visual Resources* 38 (2) : 186-209. https://doi.org/10.1080/01973762.2024.2362466.
+
+Wenz, Romain. 2013. « Linked Open Data for New Library Services: the Example of data.bnf.fr ». *JLIS.it* 4 (1) : 403. https://doi.org/10.4403/jlis.it-5509.
+
+Time Machine Organisation. « Venice Time Machine project: current state of affairs ». https://timemachine.eu/venice-time-machine-project-current-state-of-affairs
+
+Schnapp, Jeffrey, Jeff Steward et metaLAB. 2022. « Computer Vision and Cultural Heritage: A Case Study ». *Information Design Journal*, décembre.
+
+Prot, Myriam. 2003. « Naissance du projet Cim@ise de refonte du site Internet du Louvre ». ICHIM 03, Paris. https://www.archimuse.com/publishing/ichim03/119C.pdf
 
 /** Notes **/
 
-Backup slide, to be used in discussion if the question of large information systems comes up.
+These are the references I relied on. The first two (Cameron and Kenderdine, Srinivasan and colleagues) are a good theoretical entry point. Belteki, Rees and Sichani and Doerr shed particular light on issues 4 and 5.
 
-The Time Machine project aims to build a collective digital information system that maps the economic, social, cultural and geographical evolution of Europe. Digitization is only the first step, followed by a chain of extraction and modelling.
+===vvvvvv===
+
+<!-- .slide: class="text-small" -->
+
+## Où discuter, où publier
+
+| Communauté          | Rôle                                                         |
+| ------------------- | ------------------------------------------------------------ |
+| **ICOM, CIDOC**     | Comité international pour la documentation des musées        |
+| **CIDOC CRM SIG**   | Évolution de l'ontologie de référence du patrimoine          |
+| **Consortium IIIF** | Interopérabilité des images                                  |
+| **GLAM-Wiki**       | Collaboration entre institutions patrimoniales et projets Wikimedia |
+| **Huma-Num**        | Infrastructure française pour les sciences humaines et sociales |
+| **ADHO, CSDH-SCHN, Humanistica** | Organisations des humanités numériques (ADHO regroups groups by country, CSDH for Canada, Huministica France etc)     |
+
+/** Notes **/
+
+A community of practice is recognized by its places of discussion (lists, working groups, conferences) and its places of publication. Here are those that concern us most. If you wish to pursue one of these subjects, each is an entry point.
+
+===vvvvvv===
+
+## Laboratoires et groupes de recherche
+
+- DHVLab (2016)
+- Digital Art History Research Group, Courtauld Institute of Art (2016)
+- Digital art history, Max-Planck-Institut für Kunstgeschichte (2018)
+- Institute in Digital Art History, King's College Londres (2018)
+- LAB-A, UQAM (2018)
+- Ouvroir d'histoire de l'art et de muséologie numériques, Université de Montréal (2021)
+- Le Carrefour des SHN / DH-Hub - Université d'Ottawa ! https://dhsite.org/2022/10/05/serie-de-conferences-en-cultures-numeriques/
+- Take a minor ! https://www.uottawa.ca/faculty-arts/programs/undergraduate/digital-humanities 
+
+/** Notes **/
+
+These laboratories show that digital art history became institutionalized from the mid-2010s. In Montréal, the Ouvroir d'histoire de l'art et de muséologie numériques, founded in 2021, is part of this movement. In your university you have the Carrefour des SHN / DH-Hub. 

@@ -143,6 +143,25 @@
 }
 
 /*********************************************
+ * ITALIQUE SIMULÉ (polices sans variante oblique)
+ *********************************************/
+.reveal em,
+.reveal i {
+  font-style: normal;          /* on désactive l'italique synthétique du navigateur */
+  font-synthesis: none;        /* évite une double inclinaison */
+  display: inline-block;       /* nécessaire pour que la transformation s'applique au texte en ligne */
+  transform: skewX(-11deg);
+  transform-origin: left center;
+}
+
+/* italique dans un gras : on garde le poids, seule la pente change */
+.reveal em strong,
+.reveal strong em,
+.reveal i b,
+.reveal b i {
+  font-weight: 700;
+}
+/*********************************************
  * IMAGES & FIGURES
  *********************************************/
 .reveal figure > img {

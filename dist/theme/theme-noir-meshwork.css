@@ -1,0 +1,433 @@
+/**
+ * D'après le White theme for reveal.js, inversé en thème NOIR accessible.
+ * White theme par Hakim El Hattab, http://hakim.se
+
+ Les polices utilisées sont Manifont Grotesk (c) CUTE Sophie Vela, Max Lillo et al. et DM Sans (c) OFL Camille Circlude, Eugénie Bidaut, Mariel Nils, Bérénice Bouin, merci au travail de Bye-Bye Binary
+
+ CHOIX D'ACCESSIBILITÉ
+ - fond noir pur, texte blanc pur (21:1)
+ - rose et bleu de la version blanche conservés, éclaircis pour tenir
+   un contraste d'au moins 10:1 sur le noir
+ - taille de base 34 px (pour reveal par défaut, 960 x 700), et aucun texte
+   sous ~24 px
+ - plus d'italique en grand format (légendes, citations)
+ - focus clavier visible, mouvement réduit respecté
+
+ LE MESHWORK
+ Une fine bande de lignes vertes en bas de slide : une tresse, des nœuds
+ en ligature, des bouts libres. Pour la masquer sur une slide dense :
+   <!-- .slide: class="sans-fil" -->
+ Pour la masquer partout : ajouter la classe sans-fil sur <html>.
+ */
+
+@import url(./fonts/ibm-plex-mono/ibm-plex-mono.css);
+@import url(./fonts/ibm-plex-sans/ibm-plex-sans.css);
+@import url(./fonts/ibm-plex-sans-condensed/ibm-plex-sans-condensed.css);
+@import url(./fonts/BBBManifontGrotesk/BBBDManifontGrotesk.css);
+@import url(./fonts/BBBDMSans/BBBDMSans.css);
+
+
+/*********************************************
+ * GLOBAL STYLES & TYPOGRAPHY
+ *********************************************/
+:root {
+  /* Polices BBB */
+  --r-main-font: 'BBBDMSans', 'IBM Plex Sans', sans-serif;
+  --r-heading-font: 'BBBManifontGrotesk', 'IBM Plex Sans', sans-serif;
+  --r-code-font: 'IBM Plex Mono', monospace;
+
+  /* Palette */
+  --bg: #000000;
+  --ink: #ffffff;          /* 21:1 */
+  --ink-soft: #d9d9d9;     /* légendes, ~15:1 */
+  --accent: #63ff0f;       /* vert du fil, ~16:1 */
+  --accent-pale: #ffdbe8;  /* votre rose d'origine */
+  --link: #7db9ff;         /* votre bleu, éclairci pour le noir, ~10:1 */
+
+  /* Couleurs reveal */
+  --r-background-color: var(--bg);
+  --r-main-color: var(--ink);
+  --r-heading-color: var(--ink);
+  --r-link-color: var(--link);
+  --r-link-color-hover: var(--ink);
+  --r-selection-background-color: var(--accent-pale);
+  --r-selection-color: #000000;
+
+  /* Tailles */
+  --r-main-font-size: 27px;
+  --r-heading-line-height: 1.2;
+  --r-heading-text-transform: none;
+
+  --r-heading1-size: 1.6em;
+  --r-heading2-size: 1.18em;
+  --r-heading3-size: 0.7em;
+  --r-heading4-size: 1em;
+
+  --r-heading-margin: 0 0 20px 0;
+}
+
+html, body {
+  background: var(--bg);
+}
+
+.reveal {
+  color: var(--ink);
+  letter-spacing: 0.01em;
+}
+
+.reveal .slides {
+  text-align: left;
+  pointer-events: none;
+}
+
+/* Le bas de chaque slide est réservé à la bande de lignes */
+.reveal .slides section:not(.stack) {
+  box-sizing: border-box;
+  padding-bottom: 64px;
+}
+
+.reveal h1 {
+  text-align: left;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.reveal h2, .reveal h3, .reveal h4 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 15px;
+}
+
+.reveal h3, .reveal h4 {
+  color: var(--ink-soft);
+}
+
+.reveal strong, .reveal b {
+  font-weight: 700;
+}
+
+/* Liens toujours soulignés : la couleur ne doit pas être seule à les signaler */
+.reveal a {
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+
+.reveal a:hover {
+  text-decoration-thickness: 0.14em;
+}
+
+/* Focus clavier */
+.reveal a:focus-visible,
+.reveal button:focus-visible,
+.reveal [tabindex]:focus-visible {
+  outline: 4px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/*********************************************
+ * LISTES ET CONTENU DENSE
+ *********************************************/
+.reveal ul,
+.reveal ol {
+  margin-left: 1.2em;
+  margin-bottom: 1em;
+}
+
+.reveal ul li,
+.reveal ol li {
+  margin-bottom: 0.4em;
+  line-height: 1.35;
+}
+
+/* Puces : une petite croix verte (deux lignes qui se croisent), pas de rond */
+.reveal ul {
+  list-style: none;
+}
+
+.reveal ul > li {
+  position: relative;
+}
+
+.reveal ul > li::before {
+  content: "";
+  position: absolute;
+  left: -1.05em;
+  top: 0.5em;
+  width: 0.55em;
+  height: 0.55em;
+  background:
+    linear-gradient(45deg, transparent 40%, var(--accent) 40% 60%, transparent 60%),
+    linear-gradient(-45deg, transparent 40%, var(--accent) 40% 60%, transparent 60%);
+}
+
+.reveal ol > li::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.reveal .text-small {
+  font-size: 0.85em !important; /* ~29 px */
+  line-height: 1.3;
+}
+
+.reveal .text-tiny {
+  font-size: 0.75em !important; /* ~25 px : plancher */
+  line-height: 1.25;
+}
+
+.reveal ul.dense li {
+  margin-bottom: 0.2em;
+  font-size: 0.9em;
+}
+
+/*********************************************
+ * CODE & DONNÉES
+ *********************************************/
+.reveal code {
+  font-size: 0.85em;
+  font-weight: 600;
+  background-color: var(--accent-pale);
+  border-radius: 4px;
+  padding: 2px 6px;
+  color: #6b0b2c; /* bordeaux foncé sur rose pâle, ~9:1 */
+}
+
+.reveal pre {
+  box-shadow: none;
+  margin: 10px 0;
+}
+
+/* Fond sombre réservé aux VRAIS blocs de code (on exclut code.mermaid).
+   Un liseré gris les détache du fond noir de la slide. */
+.reveal pre code:not(.mermaid) {
+  background-color: #1c1c1c;
+  color: #f8f8f2;
+  border: 2px solid #9a9a9a;
+  max-height: 500px;
+  font-size: 0.75em;
+  line-height: 1.4;
+  border-radius: 6px;
+}
+
+.reveal pre code.mermaid,
+.reveal .mermaid {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  max-height: none;
+  padding: 0;
+}
+
+.reveal .mermaid svg {
+  background: transparent !important;
+}
+
+/*********************************************
+ * IMAGES & FIGURES
+ *********************************************/
+.reveal figure > img {
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+figure > figcaption {
+  font-size: 0.72em; /* ~24 px, au lieu de ~14 px */
+  color: var(--ink-soft);
+  margin-top: 5px;
+  font-style: normal;
+}
+
+.reveal figure.w75 > img,
+.reveal figure.w75 > figcaption {
+  max-width: 95%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/*********************************************
+ * TABLEAUX
+ *********************************************/
+.reveal table {
+  font-size: 0.9em;
+  border-collapse: collapse;
+  margin: 0 auto;
+}
+
+.reveal table th,
+.reveal table td {
+  padding: 8px 12px;
+  border-bottom: 2px solid #8a8a8a;
+  text-align: left;
+}
+
+.reveal table th {
+  font-weight: 700;
+  background-color: #1c1c1c;
+}
+
+/*********************************************
+ * CITATIONS
+ *********************************************/
+.reveal blockquote {
+  background: transparent;
+  border-left: 6px solid var(--accent);
+  box-shadow: none;
+  padding: 10px 20px;
+  font-style: normal; /* l'italique en grand format nuit à la lecture */
+  font-size: 1.1em;
+  margin: 20px 0;
+  width: auto;
+}
+
+.reveal blockquote p:first-child {
+  margin-top: 0;
+}
+
+.reveal blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+/*********************************************
+ * MERMAID — BLANC SUR NOIR, TRAITS ÉPAIS
+ *
+ * Nœuds noirs à contour blanc, texte blanc, flèches blanches épaisses.
+ *********************************************/
+.reveal .mermaid {
+  max-width: 100% !important;
+}
+
+.reveal .mermaid svg {
+  max-height: 62vh !important;
+  max-width: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  display: block;
+  margin: 0 auto;
+  transform: scale(1.0);
+  transform-origin: center;
+}
+
+/* Nœuds */
+.reveal .mermaid .node rect,
+.reveal .mermaid .node circle,
+.reveal .mermaid .node ellipse,
+.reveal .mermaid .node polygon,
+.reveal .mermaid .node path {
+  fill: #000000 !important;
+  stroke: #ffffff !important;
+  stroke-width: 3px !important;
+}
+
+/* Groupes / sous-graphes */
+.reveal .mermaid .cluster rect {
+  fill: #111111 !important;
+  stroke: #ffffff !important;
+  stroke-width: 2px !important;
+}
+
+/* Tout le texte du diagramme : blanc et gras */
+.reveal .mermaid text,
+.reveal .mermaid .label,
+.reveal .mermaid .nodeLabel,
+.reveal .mermaid .cluster-label,
+.reveal .mermaid .label span,
+.reveal .mermaid .label p {
+  fill: #ffffff !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+/* Flèches */
+.reveal .mermaid .edgePath .path,
+.reveal .mermaid .flowchart-link {
+  stroke: #ffffff !important;
+  stroke-width: 5px !important;
+  fill: none !important;
+}
+
+.reveal .mermaid marker path {
+  fill: #ffffff !important;
+  stroke: #ffffff !important;
+  stroke-width: 4px !important;
+}
+
+/* Étiquettes sur les flèches */
+.reveal .mermaid .edgeLabel,
+.reveal .mermaid .edgeLabel span,
+.reveal .mermaid .edgeLabel p {
+  background-color: #000000 !important;
+  font-weight: 800 !important;
+  font-size: 22px !important;
+  font-family: 'BBBDMSans', 'IBM Plex Sans', sans-serif !important;
+  color: #ffffff !important;
+}
+
+.reveal .mermaid .edgeLabel rect {
+  fill: #000000 !important;
+  opacity: 1 !important;
+}
+
+
+/*********************************************
+ * INTERFACE REVEAL
+ *********************************************/
+.reveal .progress {
+  height: 9px;
+  color: var(--accent);
+  background: #333333;
+}
+
+.reveal .controls {
+  color: var(--accent);
+}
+
+/* Frise temporelle élargie et centrée verticalement */
+.reveal .timeline-figure {
+  width: 140%;
+  max-width: none;
+  height: 70vh;
+  margin: 0 0 0 -20%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.reveal .timeline-image {
+  width: 100%;
+  max-width: none !important;
+  max-height: none !important;
+  height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal .slides section,
+  .reveal .slides > section > section,
+  .reveal .fragment,
+  .reveal .progress span {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/*********************************************
+ * ITALIQUE SIMULÉ (polices sans variante oblique)
+ *********************************************/
+.reveal em,
+.reveal i {
+  font-style: normal;          /* on désactive l'italique synthétique du navigateur */
+  font-synthesis: none;        /* évite une double inclinaison */
+  display: inline-block;       /* nécessaire pour que la transformation s'applique au texte en ligne */
+  transform: skewX(-11deg);
+  transform-origin: left center;
+}
+
+/* italique dans un gras : on garde le poids, seule la pente change */
+.reveal em strong,
+.reveal strong em,
+.reveal i b,
+.reveal b i {
+  font-weight: 700;
+}
