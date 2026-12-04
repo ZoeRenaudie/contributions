@@ -40,7 +40,7 @@
   --bg: #000000;
   --ink: #ffffff;          /* 21:1 */
   --ink-soft: #d9d9d9;     /* légendes, ~15:1 */
-  --accent: #63ff0f;       /* vert du fil, ~16:1 */
+  --accent: #ffff8b;       /* vert du fil, ~16:1 */
   --accent-pale: #ffdbe8;  /* votre rose d'origine */
   --link: #7db9ff;         /* votre bleu, éclairci pour le noir, ~10:1 */
 
@@ -232,8 +232,9 @@ html, body {
   border-radius: 4px;
 }
 
-figure > figcaption {
-  font-size: 0.72em; /* ~24 px, au lieu de ~14 px */
+.reveal figcaption,
+.reveal figure > figcaption {
+  font-size: 20px;
   color: var(--ink-soft);
   margin-top: 5px;
   font-style: normal;
@@ -250,14 +251,15 @@ figure > figcaption {
  * TABLEAUX
  *********************************************/
 .reveal table {
-  font-size: 0.9em;
+  width: 100%;
+  font-size: 1.1em;
   border-collapse: collapse;
   margin: 0 auto;
 }
 
 .reveal table th,
 .reveal table td {
-  padding: 8px 12px;
+  padding: 14px 18px;
   border-bottom: 2px solid #8a8a8a;
   text-align: left;
 }
